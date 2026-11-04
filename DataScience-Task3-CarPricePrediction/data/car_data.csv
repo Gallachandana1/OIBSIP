@@ -1,0 +1,461 @@
+Car_Name,Year,Selling_Price,Present_Price,Kms_Driven,Fuel_Type,Seller_Type,Transmission,Owner
+Hyundai Creta,2011,3.01,17.87,228226,Diesel,Dealer,Automatic,0
+Volkswagen Polo,2009,0.89,8.07,119261,CNG,dealer,Manual,0
+Ford EcoSport,2018,6.95,10.58,64912,Diesel,Dealer,Manual,0
+Maruti Ertiga,2010,1.8,11.15,109499,CNG,Individual,Manual,0
+Mahindra XUV500,2019,10.85,15.81,76511,Diesel,Dealer,Manual,0
+Maruti Ciaz,2013,2.77,9.57,126140,Diesel,Dealer,Manual,0
+Tata Nexon,2019,6.67,9.16,61022,Diesel,Dealer,Automatic,0
+Toyota Innova,2008,2.48,19.01,251902,Diesel,Dealer,Automatic,0
+Maruti Swift,2018,3.94,6.02,50648,Petrol,Individual,Manual,0
+Honda Amaze,2015,3.75,7.47,101047,Diesel,dealer,Manual,0
+Hyundai Creta,2018,9.17,15.7,77130,CNG,Dealer,Manual,0
+Hyundai Creta,2020,12.41,15.79,67260,Diesel,Dealer,Automatic,1
+Renault Duster,2012,2.06,13.26,215778,Diesel,Individual,Manual,0
+Renault Duster,2011,2.06,11.26,132188,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2018,9.84,18.24,72266,Petrol,Dealer,Manual,1
+Tata Tiago,2008,0.98,5.46,238976,Petrol,Dealer,Manual,0
+Honda Amaze,2017,5.16,9.34,82250,Diesel,Individual,Manual,0
+Toyota Etios,2008,1.05,6.48,247500,Petrol,Individual,Manual,0
+Mahindra XUV500,2014,5.57,14.42,90016,Diesel,Individual,Automatic,0
+Toyota Etios,2017,4.53,8.46,126120,Petrol,dealer,Manual,0
+Hyundai Grand i10,2016,2.8,6.13,70943,Petrol,Individual,Manual,0
+Maruti Baleno,2016,4.89,9.06,86087,petrol,Dealer,Automatic,0
+Maruti Ciaz,2008,1.21,11.27,218633,Diesel,Individual,Manual,0
+Toyota Fortuner,2013,13.34,42.25,165539,Diesel,Dealer,Automatic,0
+Maruti Ertiga,2019,6.65,11.3,92910,CNG,Individual,Manual,1
+Maruti Ertiga,2015,5.08,9.95,85084,Diesel,dealer,Automatic,0
+Maruti Baleno,2009,1.01,8.76,273367,Petrol,Dealer,Manual,0
+Ford EcoSport,2015,4.15,10.87,159556,Diesel,Dealer,Manual,0
+Hyundai Creta,2016,7.57,16.24,66349,Diesel,Dealer,Manual,1
+Renault Duster,2017,6.92,11.99,81225,Diesel,Dealer,Automatic,1
+Maruti Ertiga,2008,1.71,11.66,193364,Diesel,Dealer,Manual,0
+Mahindra Scorpio,2019,10.4,14.51,53121,Diesel,Dealer,Manual,0
+Maruti Swift,2009,0.6,6.4,216003,petrol,Individual,Manual,0
+Honda Amaze,2017,4.88,7.68,128121,CNG,Dealer,Automatic,0
+Maruti Ertiga,2019,6.52,8.88,42492,Diesel,Dealer,Manual,0
+Tata Tiago,2012,1.21,6.27,201848,Petrol,Individual,Manual,0
+Ford Endeavour,2010,5.09,36.0,247146,Diesel,Individual,Automatic,1
+Toyota Fortuner,2009,4.41,31.06,171509,Diesel,Individual,Automatic,0
+Hyundai Grand i10,2014,2.24,5.65,114680,Petrol,Individual,Manual,0
+Maruti Baleno,2008,0.73,9.25,159759,Petrol,Dealer,Automatic,0
+Toyota Innova,2014,8.56,24.45,170902,Diesel,Dealer,Manual,0
+Mahindra XUV500,2010,2.37,16.09,246880,diesel,Individual,Manual,0
+Renault Duster,2014,3.32,10.25,117401,Diesel,Dealer,Manual,1
+Hyundai i20,2014,2.77,8.18,109566,Petrol,Individual,Automatic,0
+Toyota Etios,2020,5.77,7.0,40262,Petrol,dealer,Manual,0
+Honda City,2017,7.02,13.2,119160,Petrol,Dealer,Automatic,0
+Hyundai Grand i10,2014,1.3,6.97,96728,Petrol,Dealer,Manual,1
+Toyota Etios,2013,2.46,8.32,108719,Petrol,Individual,Automatic,0
+Maruti Swift,2012,0.61,7.44,145651,Petrol,Individual,Manual,0
+Maruti Ciaz,2017,6.75,10.88,58808,Diesel,Dealer,Manual,0
+Maruti Swift,2012,1.2,7.7,183632,Petrol,Individual,Manual,1
+Maruti Ertiga,2014,4.14,10.23,122198,Diesel,dealer,Manual,0
+Ford EcoSport,2020,7.26,8.76,63371,diesel,Dealer,Automatic,0
+Maruti Ertiga,2012,2.48,12.06,171580,Diesel,Dealer,Automatic,1
+Maruti Swift,2008,0.94,7.57,264684,petrol,Dealer,Manual,0
+Tata Nexon,2012,3.29,11.17,170810,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2018,9.98,16.77,88877,Petrol,Dealer,Manual,0
+Mahindra XUV500,2015,6.21,13.74,126019,Diesel,Dealer,Manual,0
+Tata Nexon,2018,5.98,9.49,98219,Diesel,Dealer,Automatic,0
+Volkswagen Polo,2012,1.25,7.15,214196,CNG,Dealer,Manual,0
+Toyota Fortuner,2017,18.78,38.82,125551,diesel,Individual,Manual,1
+Mahindra XUV500,2015,6.91,16.04,95117,Diesel,Dealer,Manual,0
+Maruti Baleno,2014,3.22,8.63,114388,Petrol,Dealer,Automatic,0
+Ford EcoSport,2014,2.68,8.85,152731,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2011,2.44,19.58,150321,Petrol,Dealer,Automatic,0
+Toyota Innova,2013,7.42,23.35,112163,Diesel,Dealer,Manual,0
+Tata Tiago,2014,1.57,6.57,147721,CNG,Individual,Manual,1
+Ford EcoSport,2015,4.45,10.95,94635,Diesel,Dealer,Manual,1
+Maruti Ciaz,2010,1.3,10.18,184928,Diesel,Individual,Manual,0
+Ford Endeavour,2015,14.18,30.31,135300,diesel,Dealer,Automatic,0
+Hyundai Grand i10,2018,3.92,6.39,72870,Petrol,Dealer,Manual,0
+Honda Amaze,2010,1.07,6.92,137991,Diesel,Individual,Automatic,0
+Maruti Baleno,2012,0.6,7.72,186208,Petrol,Individual,Automatic,0
+Mahindra Scorpio,2020,9.59,12.57,57603,Diesel,Dealer,Manual,0
+Hyundai Verna,2010,2.3,13.08,240716,Diesel,Individual,Manual,0
+Maruti Ciaz,2020,8.01,10.01,65413,Diesel,Individual,Automatic,0
+Maruti Swift,2013,2.39,7.72,99511,Petrol,Dealer,Manual,0
+Mahindra Scorpio,2010,2.4,13.72,141178,Diesel,Individual,Manual,0
+Toyota Corolla Altis,2017,11.82,22.17,121684,Petrol,Dealer,Manual,0
+Hyundai Grand i10,2013,1.74,5.56,108424,Petrol,Individual,Automatic,0
+Tata Nexon,2016,5.67,10.16,82547,Diesel,Individual,Automatic,0
+Honda Civic,2013,5.17,19.91,108994,Petrol,Dealer,Automatic,0
+Renault Duster,2014,3.56,10.54,106706,diesel,Individual,Manual,0
+Hyundai Verna,2008,1.42,12.06,207976,Diesel,Dealer,Manual,0
+Toyota Innova,2020,17.56,22.37,59746,Diesel,Individual,Manual,0
+Maruti Ciaz,2008,1.6,10.68,254985,diesel,Dealer,Manual,0
+Ford Endeavour,2014,15.77,36.18,86761,diesel,Dealer,Automatic,0
+Toyota Corolla Altis,2015,5.89,16.83,137752,Petrol,Individual,Manual,0
+Toyota Fortuner,2014,14.42,41.27,140311,diesel,Dealer,Manual,0
+Maruti Dzire,2010,0.91,7.97,150966,Diesel,Dealer,Manual,0
+Volkswagen Vento,2019,7.32,9.96,40808,Diesel,Individual,Manual,0
+Renault Duster,2014,4.16,10.74,154131,Diesel,Dealer,Manual,0
+Ford Endeavour,2012,11.08,37.93,100409,Diesel,Dealer,Automatic,0
+Honda Amaze,2020,7.16,8.5,35133,Diesel,Dealer,Manual,0
+Volkswagen Vento,2018,6.62,10.13,112801,diesel,Dealer,Manual,0
+Maruti Dzire,2014,2.61,8.15,149570,Diesel,Dealer,Automatic,0
+Toyota Innova,2018,13.44,21.36,95619,Diesel,Dealer,Manual,0
+Ford Endeavour,2012,5.19,28.83,218133,CNG,Dealer,Automatic,0
+Honda City,2016,6.34,13.73,118393,Petrol,Individual,Automatic,0
+Ford Endeavour,2016,16.37,36.04,151856,Diesel,Individual,Manual,0
+Volkswagen Polo,2013,1.76,8.54,199993,petrol,Dealer,Manual,3
+Hyundai Creta,2008,1.5,16.35,198747,Diesel,Dealer,Automatic,0
+Honda Amaze,2014,2.56,7.58,151457,Diesel,Dealer,Manual,1
+Maruti Baleno,2018,6.25,9.99,111116,Petrol,Dealer,Automatic,0
+Renault Duster,2017,5.77,10.25,75902,Diesel,Individual,Automatic,0
+Renault Duster,2008,1.74,13.4,266706,diesel,Dealer,Automatic,1
+Honda Civic,2019,14.6,20.4,97204,Petrol,Dealer,Automatic,0
+Volkswagen Vento,2012,2.28,12.5,196855,Diesel,Dealer,Automatic,1
+Volkswagen Vento,2014,4.27,12.7,156756,Diesel,Dealer,Manual,0
+Tata Tiago,2020,4.72,5.98,36916,Petrol,Dealer,Manual,0
+Renault Duster,2009,1.97,13.22,173863,Diesel,Dealer,Automatic,0
+Hyundai i20,2012,1.77,7.62,166942,Petrol,Individual,Manual,0
+Maruti Baleno,2015,2.84,9.05,90987,Petrol,Individual,Automatic,1
+Volkswagen Polo,2017,2.88,6.56,131401,Petrol,Individual,Manual,0
+Honda City,2018,8.46,12.74,68055,CNG,Dealer,Automatic,0
+Hyundai Verna,2009,1.36,13.46,277987,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2012,3.1,16.85,102963,Petrol,Dealer,Manual,0
+Tata Tiago,2018,3.95,6.59,77538,Petrol,Dealer,Manual,0
+Honda Civic,2008,2.53,19.76,296759,Petrol,Individual,Automatic,0
+Tata Nexon,2020,8.95,11.43,83540,Diesel,Individual,Automatic,0
+Volkswagen Polo,2012,1.3,7.86,118334,Petrol,dealer,Manual,1
+Tata Tiago,2019,4.01,6.03,46501,Petrol,Dealer,Manual,0
+Toyota Fortuner,2009,5.45,39.66,241652,Diesel,Dealer,Automatic,0
+Hyundai Grand i10,2013,1.45,5.87,209066,Petrol,Dealer,Manual,0
+Hyundai Verna,2012,1.96,11.1,203733,Diesel,Individual,Manual,0
+Mahindra Scorpio,2015,5.41,11.89,108382,Diesel,Dealer,Manual,0
+Ford Endeavour,2019,22.85,29.61,61729,Diesel,Dealer,Automatic,0
+Toyota Corolla Altis,2009,2.13,16.46,219201,Petrol,Dealer,Manual,0
+Hyundai Grand i10,2009,1.57,7.36,216242,Petrol,Individual,Manual,0
+Maruti Baleno,2016,3.84,7.66,115823,Petrol,Dealer,Automatic,0
+Toyota Fortuner,2011,6.69,39.46,191060,Diesel,Dealer,Automatic,0
+Maruti Baleno,2020,5.93,7.4,71274,petrol,Dealer,Automatic,0
+Maruti Ertiga,2011,2.61,11.34,102834,Diesel,Dealer,Manual,0
+Maruti Ciaz,2013,3.79,11.86,188059,Diesel,Dealer,Manual,0
+Maruti Baleno,2017,4.76,9.2,128031,Petrol,Dealer,Automatic,0
+Toyota Corolla Altis,2015,6.66,19.85,154296,Petrol,Individual,Manual,0
+Maruti Swift,2015,3.18,7.21,103482,Petrol,Dealer,Manual,0
+Maruti Swift,2012,0.82,6.42,189321,Petrol,Dealer,Manual,0
+Honda Amaze,2012,1.95,8.8,101085,Diesel,Individual,Manual,0
+Mahindra XUV500,2017,7.51,13.71,58786,Diesel,Individual,Manual,0
+Mahindra XUV500,2012,3.73,16.02,126127,CNG,Dealer,Manual,0
+Mahindra XUV500,2014,4.51,13.66,92320,Diesel,Dealer,Manual,1
+Hyundai i20,2012,1.88,9.65,125932,Petrol,dealer,Manual,0
+Honda Amaze,2018,6.25,9.19,98846,Diesel,Dealer,Manual,0
+Maruti Dzire,2009,1.11,8.0,161747,Diesel,dealer,Manual,0
+Toyota Fortuner,2011,7.48,38.54,119202,Diesel,Individual,Automatic,0
+Hyundai Creta,2016,7.5,14.72,119417,Diesel,Dealer,Automatic,0
+Honda Civic,2010,2.59,18.7,240602,Petrol,Dealer,Automatic,1
+Volkswagen Polo,2020,5.55,7.14,69099,Petrol,Dealer,Manual,0
+Honda Civic,2020,18.42,23.16,59334,Petrol,Dealer,Automatic,0
+Volkswagen Polo,2020,5.34,7.16,72644,Petrol,Dealer,Manual,0
+Maruti Dzire,2008,1.17,8.94,153588,Diesel,Dealer,Manual,0
+Tata Tiago,2008,1.8,6.04,132770,Petrol,Dealer,Manual,0
+Hyundai Grand i10,2017,3.06,5.77,81065,Petrol,Individual,Manual,0
+Mahindra Scorpio,2011,1.94,13.1,117508,Diesel,Individual,Manual,0
+Volkswagen Polo,2008,1.39,6.74,233866,Petrol,Dealer,Manual,0
+Renault Duster,2009,1.84,10.96,121153,Diesel,Dealer,Manual,0
+Hyundai Creta,2020,11.83,13.45,46326,diesel,Dealer,Automatic,0
+Toyota Innova,2008,3.34,25.01,241682,Diesel,Individual,Manual,0
+Hyundai i20,2009,1.03,9.73,211589,Petrol,Individual,Manual,0
+Maruti Ertiga,2020,8.24,11.0,40177,Diesel,Dealer,Manual,1
+Toyota Innova,2014,6.32,21.83,133342,Diesel,Individual,Manual,1
+Volkswagen Vento,2009,1.58,12.35,132194,Diesel,Dealer,Manual,0
+Volkswagen Polo,2009,0.82,8.6,193529,Petrol,Dealer,Manual,0
+Volkswagen Vento,2018,7.62,11.56,96865,Diesel,Dealer,Manual,0
+Mahindra XUV500,2016,7.58,15.19,150257,diesel,Dealer,Manual,0
+Renault Duster,2020,10.26,13.22,54072,Diesel,Individual,Manual,0
+Maruti Dzire,2015,3.65,7.69,132568,Diesel,Dealer,Manual,0
+Toyota Fortuner,2011,7.2,35.83,121893,Diesel,Dealer,Automatic,0
+Renault Duster,2009,1.86,11.77,120492,Diesel,Dealer,Manual,0
+Toyota Fortuner,2010,5.08,32.72,137295,Diesel,Individual,Automatic,0
+Hyundai Creta,2009,2.86,13.71,253499,Diesel,Dealer,Automatic,0
+Volkswagen Vento,2012,1.79,9.49,109640,Diesel,Dealer,Manual,0
+Ford Endeavour,2020,31.9,39.73,52347,Diesel,Dealer,Manual,0
+Tata Nexon,2012,2.74,10.71,141563,Diesel,Individual,Automatic,0
+Ford EcoSport,2016,4.35,8.89,152155,Diesel,Individual,Automatic,0
+Hyundai Verna,2012,2.64,14.27,152821,Diesel,Dealer,Manual,1
+Maruti Swift,2014,2.37,7.4,74999,petrol,Individual,Automatic,0
+Mahindra XUV500,2012,3.64,15.53,143520,Diesel,dealer,Manual,0
+Hyundai Verna,2017,6.06,10.89,91594,diesel,Dealer,Manual,0
+Maruti Baleno,2008,1.7,7.92,174456,Petrol,dealer,Automatic,1
+Toyota Etios,2019,5.22,6.49,74383,petrol,Dealer,Automatic,0
+Ford Endeavour,2013,4.72,31.87,165587,Diesel,Dealer,Manual,3
+Toyota Innova,2012,6.43,26.09,194980,Diesel,Dealer,Automatic,0
+Volkswagen Vento,2019,6.29,9.61,69004,Diesel,Individual,Manual,0
+Maruti Ertiga,2020,8.75,11.37,71894,Diesel,Dealer,Automatic,0
+Toyota Corolla Altis,2015,6.94,19.11,112780,petrol,Individual,Manual,0
+Toyota Fortuner,2014,12.26,37.92,167479,Diesel,Dealer,Automatic,1
+Ford EcoSport,2016,5.67,11.74,147856,Diesel,Dealer,Manual,1
+Honda City,2015,5.12,12.69,93996,Petrol,Dealer,Automatic,0
+Renault Duster,2020,8.17,10.26,65844,Diesel,Individual,Automatic,0
+Ford Endeavour,2010,4.54,31.82,225967,Diesel,Dealer,Manual,0
+Volkswagen Polo,2011,1.35,7.57,127357,Petrol,Dealer,Manual,0
+Renault Duster,2019,8.07,11.05,93682,Diesel,Dealer,Manual,0
+Honda Civic,2014,8.73,21.45,81058,Petrol,Dealer,Automatic,0
+Toyota Innova,2010,4.13,25.81,232502,Diesel,Individual,Manual,0
+Maruti Ertiga,2011,1.04,9.28,203153,diesel,Dealer,Manual,0
+Mahindra XUV500,2015,7.85,15.98,100746,diesel,Dealer,Automatic,0
+Tata Tiago,2017,3.41,5.47,56231,Petrol,Individual,Automatic,0
+Volkswagen Polo,2011,1.77,7.07,120437,Petrol,Dealer,Manual,0
+Hyundai Creta,2012,2.77,13.32,174104,Diesel,Individual,Automatic,0
+Mahindra Scorpio,2016,7.73,15.39,66414,Diesel,Dealer,Manual,0
+Tata Nexon,2008,1.25,10.83,211179,Diesel,Individual,Manual,0
+Volkswagen Polo,2012,0.6,8.62,166532,Petrol,Dealer,Manual,0
+Toyota Corolla Altis,2015,6.07,16.91,160710,Petrol,Individual,Manual,0
+Volkswagen Vento,2015,3.92,9.91,144298,Diesel,Dealer,Manual,0
+Maruti Dzire,2016,3.88,6.72,100175,Diesel,Dealer,Manual,0
+Mahindra Scorpio,2018,7.2,12.14,101316,Diesel,Individual,Manual,0
+Toyota Corolla Altis,2015,6.96,19.48,155719,Petrol,Dealer,Manual,0
+Maruti Ertiga,2019,8.08,11.63,89835,Diesel,dealer,Manual,0
+Toyota Etios,2008,1.2,7.11,197676,Petrol,Individual,Manual,1
+Maruti Baleno,2008,0.82,7.28,177931,Petrol,Dealer,Automatic,0
+Ford Endeavour,2013,11.08,36.75,148145,Diesel,Individual,Automatic,0
+Toyota Etios,2012,1.6,6.39,112344,petrol,Dealer,Manual,0
+Renault Duster,2014,5.14,12.29,91938,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2014,5.36,17.25,173227,Petrol,Dealer,Automatic,0
+Toyota Corolla Altis,2012,2.6,16.41,197449,Petrol,Individual,Manual,0
+Tata Nexon,2018,5.92,9.39,120577,Diesel,Individual,Automatic,0
+Mahindra XUV500,2008,2.35,13.72,283936,Diesel,Dealer,Manual,0
+Toyota Innova,2014,9.12,23.47,97488,Diesel,Dealer,Manual,0
+Maruti Ciaz,2015,4.98,10.42,97981,diesel,Dealer,Manual,0
+Hyundai Grand i10,2015,2.73,5.79,173325,petrol,Individual,Automatic,0
+Volkswagen Polo,2012,0.6,6.46,183502,Petrol,Dealer,Automatic,1
+Mahindra Scorpio,2017,6.76,11.97,113671,Diesel,Dealer,Manual,0
+Maruti Ciaz,2013,1.9,12.34,115549,Diesel,Dealer,Manual,3
+Ford EcoSport,2020,7.93,10.12,59542,diesel,Dealer,Manual,0
+Maruti Baleno,2020,4.74,8.53,71829,Petrol,Individual,Manual,1
+Honda City,2018,6.98,11.9,102252,Petrol,Dealer,Automatic,0
+Hyundai Grand i10,2014,2.15,6.44,129996,Petrol,Dealer,Manual,0
+Toyota Innova,2019,16.6,23.86,40856,Diesel,dealer,Manual,1
+Toyota Innova,2014,7.41,19.2,83925,Diesel,Individual,Manual,0
+Maruti Swift,2019,3.66,6.03,78752,Petrol,Individual,Manual,0
+Ford Endeavour,2010,5.97,39.03,116263,Diesel,Individual,Manual,1
+Honda Civic,2008,3.38,18.13,265204,Petrol,Individual,Automatic,0
+Volkswagen Polo,2013,2.29,8.39,108202,Petrol,Dealer,Manual,0
+Toyota Corolla Altis,2016,8.5,18.92,131545,Petrol,Dealer,Manual,0
+Maruti Dzire,2015,2.31,6.9,117119,Diesel,Individual,Manual,0
+Honda Civic,2008,3.16,18.24,138269,Petrol,Individual,Automatic,0
+Toyota Innova,2009,2.75,22.47,118698,diesel,dealer,Manual,0
+Hyundai i20,2018,3.71,7.42,82073,Petrol,Individual,Manual,0
+Maruti Ciaz,2009,1.87,12.49,175518,Diesel,dealer,Manual,0
+Toyota Innova,2009,3.16,20.14,136573,Diesel,Dealer,Manual,0
+Toyota Fortuner,2019,20.83,33.4,55656,Diesel,Dealer,Automatic,3
+Maruti Baleno,2019,5.41,8.04,86550,Petrol,Dealer,Automatic,0
+Maruti Ciaz,2013,2.17,10.29,101346,Diesel,Individual,Manual,1
+Tata Tiago,2011,0.9,5.85,213779,petrol,Individual,Manual,0
+Tata Nexon,2017,6.57,10.72,82430,Diesel,Dealer,Automatic,1
+Toyota Corolla Altis,2011,3.14,21.28,143418,Petrol,Dealer,Automatic,0
+Hyundai i20,2010,1.26,8.24,210687,Petrol,Individual,Automatic,0
+Volkswagen Polo,2019,4.97,8.27,78433,Petrol,dealer,Automatic,3
+Hyundai Verna,2014,4.21,10.81,177315,diesel,Individual,Automatic,0
+Maruti Ciaz,2010,2.0,11.7,113591,diesel,Dealer,Manual,0
+Hyundai Verna,2010,2.53,13.45,210765,Diesel,Dealer,Automatic,1
+Toyota Etios,2013,1.39,6.24,185386,petrol,Dealer,Manual,0
+Tata Tiago,2014,0.74,6.69,150434,Petrol,Dealer,Manual,3
+Ford EcoSport,2014,4.08,10.22,105167,Diesel,Individual,Automatic,0
+Toyota Fortuner,2011,6.49,34.21,156452,Diesel,Dealer,Automatic,0
+Maruti Dzire,2018,4.48,7.16,89522,Diesel,Dealer,Manual,0
+Tata Nexon,2015,5.24,11.94,104895,diesel,Individual,Automatic,0
+Maruti Ciaz,2009,2.22,12.73,226719,Diesel,Dealer,Manual,0
+Maruti Swift,2019,4.92,7.29,98175,CNG,Dealer,Manual,0
+Renault Duster,2016,4.42,10.31,107707,Diesel,Dealer,Manual,1
+Maruti Baleno,2009,1.22,8.98,188542,CNG,Individual,Automatic,0
+Tata Tiago,2013,2.17,5.37,174839,Petrol,Dealer,Automatic,0
+Honda Amaze,2019,5.56,7.79,44408,Diesel,Individual,Manual,0
+Toyota Corolla Altis,2012,3.6,20.53,98725,Petrol,Individual,Manual,1
+Toyota Corolla Altis,2013,3.95,19.54,164905,CNG,Dealer,Manual,0
+Ford EcoSport,2015,3.91,8.99,94646,Diesel,Dealer,Manual,0
+Volkswagen Polo,2016,4.14,8.19,118606,Petrol,Dealer,Automatic,0
+Honda Civic,2015,10.25,22.9,98444,Petrol,Dealer,Automatic,0
+Maruti Dzire,2019,5.69,7.67,75361,diesel,Dealer,Manual,0
+Volkswagen Vento,2016,4.96,10.2,90960,Diesel,Individual,Manual,0
+Volkswagen Polo,2015,2.45,7.86,103674,Petrol,Dealer,Manual,1
+Toyota Fortuner,2009,5.84,38.81,168817,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2020,15.37,22.18,49419,Petrol,Individual,Manual,0
+Honda Civic,2019,14.73,23.31,57912,Petrol,Individual,Automatic,1
+Toyota Etios,2015,3.35,7.81,81312,Petrol,Dealer,Manual,0
+Maruti Dzire,2008,1.6,8.9,253208,Diesel,Individual,Manual,0
+Maruti Swift,2018,4.64,7.37,46232,Petrol,Individual,Manual,0
+Honda Civic,2012,2.53,19.07,97468,Petrol,Individual,Manual,0
+Honda Amaze,2020,4.87,6.75,56981,Diesel,dealer,Manual,0
+Volkswagen Polo,2010,0.6,6.44,189476,Petrol,Individual,Manual,0
+Maruti Ciaz,2008,1.17,10.33,122764,Diesel,Dealer,Manual,0
+Maruti Ciaz,2012,2.95,12.09,153003,Diesel,Dealer,Manual,0
+Hyundai Creta,2017,11.04,17.58,103213,Diesel,Dealer,Automatic,0
+Toyota Fortuner,2019,26.99,38.17,86078,Diesel,Individual,Automatic,0
+Tata Tiago,2017,3.4,6.54,85446,Petrol,Dealer,Manual,1
+Maruti Ertiga,2016,5.1,12.16,134433,Diesel,Dealer,Manual,0
+Honda Amaze,2013,1.5,8.67,187308,Diesel,Individual,Manual,1
+Toyota Etios,2018,5.0,8.5,81403,Petrol,Individual,Manual,0
+Honda City,2017,7.12,11.79,84530,Petrol,Dealer,Automatic,0
+Volkswagen Polo,2012,0.63,6.55,185294,Petrol,Dealer,Manual,1
+Hyundai Creta,2018,11.11,17.13,49545,Diesel,Individual,Automatic,0
+Mahindra XUV500,2012,3.64,18.0,148274,Diesel,Dealer,Manual,0
+Maruti Ciaz,2011,1.94,10.86,162456,diesel,Dealer,Manual,3
+Renault Duster,2008,2.24,13.62,263650,diesel,Individual,Manual,0
+Honda Amaze,2018,5.73,9.06,87858,Diesel,Individual,Manual,0
+Ford Endeavour,2014,16.18,38.95,105884,diesel,Dealer,Automatic,0
+Ford EcoSport,2013,2.71,9.66,131382,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2014,6.06,22.15,159458,Petrol,Individual,Manual,0
+Mahindra XUV500,2020,9.79,15.21,42274,Diesel,Dealer,Manual,3
+Maruti Ertiga,2009,1.36,11.24,195100,Diesel,Dealer,Manual,0
+Maruti Dzire,2019,5.45,7.87,43358,Diesel,Dealer,Manual,1
+Mahindra XUV500,2010,2.25,16.9,221667,CNG,dealer,Manual,0
+Hyundai i20,2016,4.37,8.46,116635,CNG,Dealer,Automatic,0
+Renault Duster,2020,9.0,11.47,49650,diesel,Dealer,Manual,1
+Honda City,2013,3.3,16.15,202314,CNG,Dealer,Manual,0
+Hyundai Grand i10,2018,2.59,5.42,58591,Petrol,Individual,Manual,0
+Volkswagen Polo,2014,2.71,6.42,182670,CNG,Dealer,Automatic,0
+Maruti Swift,2018,4.02,7.2,74647,Petrol,Individual,Manual,0
+Maruti Baleno,2017,4.39,8.64,74664,Petrol,Dealer,Automatic,0
+Maruti Swift,2013,1.85,7.81,180549,petrol,Dealer,Manual,0
+Maruti Ciaz,2009,1.19,11.84,117530,Diesel,Individual,Manual,0
+Honda Civic,2013,3.89,17.74,195910,Petrol,Individual,Manual,0
+Maruti Ertiga,2008,1.38,9.46,165091,Diesel,Individual,Manual,0
+Honda City,2014,4.19,12.86,170788,Petrol,Individual,Automatic,0
+Toyota Fortuner,2017,21.29,35.04,122029,Diesel,Dealer,Automatic,0
+Honda City,2014,5.25,15.51,148800,Petrol,Dealer,Automatic,0
+Toyota Fortuner,2011,5.59,33.33,171392,Diesel,Dealer,Automatic,0
+Honda Civic,2017,12.84,23.57,77241,Petrol,Dealer,Manual,0
+Toyota Corolla Altis,2013,4.74,17.89,173769,Petrol,Dealer,Manual,0
+Toyota Corolla Altis,2017,8.99,17.28,65437,Petrol,Individual,Manual,0
+Volkswagen Polo,2020,5.35,7.13,39805,Petrol,Dealer,Manual,1
+Maruti Baleno,2020,7.07,8.96,67293,Petrol,Dealer,Automatic,0
+Volkswagen Vento,2016,4.92,11.23,140659,Diesel,Dealer,Manual,1
+Renault Duster,2015,4.15,9.96,141971,Diesel,Dealer,Manual,0
+Mahindra XUV500,2016,8.61,18.65,72331,Diesel,dealer,Manual,1
+Hyundai Verna,2018,7.91,13.77,69925,Diesel,Dealer,Manual,1
+Ford EcoSport,2016,3.91,8.57,111258,Diesel,Dealer,Automatic,0
+Mahindra XUV500,2008,2.14,13.58,194477,Diesel,Dealer,Manual,0
+Ford EcoSport,2014,3.3,10.56,109275,Diesel,Individual,Manual,0
+Hyundai Verna,2015,5.75,12.12,94436,Diesel,Dealer,Manual,0
+Maruti Dzire,2009,0.83,7.44,153295,Diesel,Individual,Manual,0
+Toyota Innova,2019,16.31,22.3,89837,Diesel,Individual,Automatic,0
+Tata Nexon,2014,4.38,9.66,101646,diesel,Dealer,Automatic,0
+Toyota Corolla Altis,2012,3.0,20.17,195924,Petrol,Dealer,Manual,0
+Hyundai Verna,2020,12.54,14.27,82441,Diesel,Dealer,Automatic,0
+Toyota Etios,2020,4.54,6.88,40173,Petrol,Individual,Manual,0
+Maruti Baleno,2013,1.06,7.24,165580,Petrol,Individual,Manual,1
+Honda City,2010,2.38,14.34,137504,Petrol,Dealer,Automatic,0
+Tata Nexon,2015,4.85,10.33,119152,Diesel,Individual,Automatic,0
+Toyota Fortuner,2018,23.67,41.9,89102,Diesel,Individual,Manual,1
+Hyundai Grand i10,2018,4.85,6.86,68530,Petrol,Dealer,Manual,0
+Toyota Fortuner,2009,4.44,30.83,268241,Diesel,Individual,Automatic,0
+Tata Tiago,2017,3.57,5.72,102703,Petrol,Dealer,Manual,0
+Hyundai Verna,2017,6.24,11.16,118712,Diesel,Individual,Manual,0
+Tata Tiago,2018,3.92,6.37,91867,Petrol,dealer,Automatic,1
+Volkswagen Polo,2011,1.13,7.15,177983,Petrol,Individual,Manual,0
+Hyundai Creta,2019,8.97,13.9,74115,Diesel,Individual,Manual,0
+Hyundai Verna,2018,7.67,12.17,92614,Diesel,Dealer,Manual,0
+Maruti Ertiga,2017,6.64,11.59,95851,Diesel,Individual,Manual,0
+Maruti Ertiga,2013,3.37,11.5,135233,Diesel,Dealer,Manual,1
+Honda City,2016,6.93,14.95,153356,Petrol,Dealer,Automatic,0
+Tata Nexon,2014,4.63,10.97,148081,Diesel,Dealer,Automatic,0
+Honda Amaze,2013,2.47,8.95,182325,Diesel,Dealer,Manual,0
+Toyota Innova,2016,12.19,22.67,85850,Diesel,dealer,Manual,0
+Hyundai i20,2015,2.02,7.53,163640,Petrol,Dealer,Manual,0
+Hyundai i20,2010,1.76,9.58,262758,Petrol,Individual,Manual,0
+Volkswagen Polo,2017,3.78,7.58,80328,Petrol,Individual,Manual,0
+Toyota Corolla Altis,2020,12.08,16.79,51416,Petrol,Dealer,Manual,0
+Toyota Innova,2014,5.86,18.95,161749,Diesel,Individual,Manual,0
+Ford Endeavour,2020,29.67,36.35,54041,Diesel,Individual,Automatic,0
+Volkswagen Polo,2014,1.92,7.83,158701,Petrol,Individual,Manual,0
+Renault Duster,2015,4.76,10.98,83839,Diesel,Individual,Manual,0
+Maruti Swift,2017,4.02,7.39,119585,Petrol,Dealer,Automatic,0
+Mahindra Scorpio,2018,7.86,12.53,99384,Diesel,Dealer,Manual,0
+Maruti Dzire,2013,1.7,8.87,83603,Diesel,Dealer,Manual,1
+Toyota Fortuner,2010,5.35,34.31,239210,Diesel,Dealer,Automatic,0
+Honda Amaze,2015,4.07,9.21,101612,Diesel,Dealer,Manual,0
+Maruti Dzire,2010,1.23,7.1,248491,Diesel,Individual,Manual,0
+Maruti Baleno,2017,5.52,9.84,129643,Petrol,Individual,Automatic,0
+Maruti Swift,2013,1.03,6.28,179670,Petrol,Dealer,Manual,0
+Mahindra XUV500,2013,4.46,17.08,136513,Diesel,Individual,Manual,0
+Toyota Corolla Altis,2014,5.74,20.35,120387,Petrol,Dealer,Manual,1
+Mahindra XUV500,2008,2.2,13.93,134153,Diesel,Dealer,Automatic,0
+Maruti Dzire,2008,1.16,8.24,252712,Diesel,Dealer,Manual,0
+Volkswagen Vento,2019,9.01,13.06,49705,Diesel,Dealer,Manual,0
+Maruti Ertiga,2008,1.5,9.69,182589,Diesel,Individual,Manual,0
+Toyota Corolla Altis,2008,2.82,18.27,162392,Petrol,Dealer,Manual,1
+Toyota Innova,2008,2.76,20.93,227878,CNG,Individual,Automatic,0
+Maruti Ertiga,2017,6.13,10.22,69113,Diesel,dealer,Manual,0
+Honda Civic,2019,14.93,22.28,61104,Petrol,Individual,Automatic,0
+Ford EcoSport,2014,3.49,9.4,83618,Diesel,Dealer,Manual,0
+Toyota Etios,2011,1.09,7.12,201160,Petrol,Dealer,Manual,0
+Toyota Innova,2009,3.4,25.41,239994,Diesel,Individual,Manual,0
+Toyota Innova,2014,7.48,25.02,102845,Diesel,Dealer,Manual,1
+Toyota Corolla Altis,2015,7.78,19.65,151926,Petrol,Dealer,Manual,0
+Maruti Ertiga,2013,2.95,11.63,180885,Diesel,Dealer,Manual,0
+Honda Amaze,2014,2.07,7.96,121114,Diesel,Dealer,Automatic,1
+Maruti Dzire,2020,6.42,7.9,66466,Diesel,Individual,Manual,0
+Toyota Fortuner,2010,5.46,37.77,123801,Diesel,Dealer,Automatic,3
+Honda Civic,2008,2.61,17.62,159970,Petrol,Individual,Automatic,0
+Honda Amaze,2019,5.05,7.79,88635,Diesel,Dealer,Manual,0
+Honda Amaze,2020,6.73,8.93,37038,Diesel,Dealer,Manual,1
+Volkswagen Vento,2020,8.27,11.75,70339,Diesel,Dealer,Manual,1
+Toyota Fortuner,2011,5.11,32.52,140727,Diesel,Individual,Automatic,0
+Maruti Dzire,2013,2.29,6.8,110737,Diesel,Dealer,Manual,0
+Mahindra XUV500,2011,2.01,14.14,174139,Diesel,Individual,Manual,0
+Ford Endeavour,2012,5.72,30.55,221733,Diesel,Individual,Automatic,0
+Honda City,2010,2.15,14.33,168195,Petrol,Dealer,Automatic,0
+Tata Tiago,2008,1.12,5.91,134918,CNG,Dealer,Manual,0
+Maruti Dzire,2017,4.39,8.66,78510,Diesel,dealer,Manual,1
+Ford EcoSport,2013,3.19,10.56,115013,Diesel,Dealer,Manual,0
+Tata Tiago,2016,3.31,6.21,80605,Petrol,Dealer,Automatic,0
+Maruti Dzire,2017,4.12,7.98,123041,Diesel,Dealer,Manual,0
+Maruti Ciaz,2015,5.78,11.26,81703,Diesel,Dealer,Manual,0
+Volkswagen Polo,2017,3.76,7.64,126472,Petrol,Individual,Manual,0
+Toyota Etios,2020,5.32,8.26,34266,Petrol,Individual,Manual,0
+Toyota Etios,2018,4.5,8.32,111344,Petrol,Dealer,Automatic,0
+Toyota Corolla Altis,2019,15.17,22.02,55106,Petrol,Dealer,Manual,0
+Toyota Corolla Altis,2018,10.62,16.2,106569,Petrol,Dealer,Automatic,0
+Volkswagen Vento,2009,1.83,11.68,140265,Diesel,Dealer,Manual,0
+Volkswagen Vento,2015,5.01,10.94,120489,diesel,Individual,Manual,0
+Hyundai i20,2015,2.63,7.88,137504,Petrol,Dealer,Manual,0
+Hyundai Creta,2011,3.03,15.21,139134,Diesel,Individual,Automatic,0
+Mahindra Scorpio,2015,5.5,11.8,77823,Diesel,Dealer,Manual,0
+Toyota Etios,2014,1.84,8.44,132899,Petrol,Dealer,Manual,1
+Hyundai i20,2008,1.6,8.7,238389,Petrol,Dealer,Manual,0
+Maruti Ciaz,2016,5.74,12.02,148805,Diesel,Individual,Manual,0
+Renault Duster,2011,2.23,12.5,137857,Diesel,Dealer,Manual,1
+Ford Endeavour,2019,25.45,35.29,44803,Diesel,Dealer,Manual,0
+Toyota Corolla Altis,2015,7.4,22.41,116442,petrol,Individual,Manual,0
+Honda City,2014,5.14,14.65,125024,Petrol,Dealer,Automatic,0
+Maruti Dzire,2011,0.91,8.33,187536,Diesel,Dealer,Manual,1
+Tata Tiago,2010,0.75,5.52,246948,Petrol,Dealer,Automatic,0
+Maruti Ciaz,2012,1.79,9.75,151097,Diesel,Dealer,Manual,0
+Honda Amaze,2011,1.77,8.81,123009,Diesel,Dealer,Manual,3
+Mahindra Scorpio,2012,2.44,13.1,171060,CNG,Individual,Automatic,0
+Hyundai Grand i10,2013,1.68,5.58,133560,Petrol,Dealer,Manual,0
+Honda Amaze,2013,2.05,7.32,128473,Diesel,Individual,Manual,0
+Tata Tiago,2013,0.93,5.37,189619,Petrol,Dealer,Automatic,0
+Tata Nexon,2008,1.83,11.0,165981,Diesel,Individual,Automatic,0
+Toyota Corolla Altis,2014,5.82,18.98,116345,Petrol,Dealer,Manual,0
+Toyota Corolla Altis,2011,2.22,16.25,130924,petrol,Dealer,Manual,0
+Hyundai Creta,2014,3.78,13.27,167637,Diesel,Individual,Manual,1
+Renault Duster,2008,1.92,12.97,253554,Diesel,Dealer,Automatic,0
+Ford Endeavour,2020,23.28,29.82,69982,Diesel,Dealer,Manual,0
+Maruti Swift,2011,0.92,6.25,152560,petrol,Dealer,Manual,0
+Maruti Ertiga,2016,4.48,8.99,133899,Diesel,Dealer,Automatic,0
+Honda Civic,2010,3.19,24.32,174215,Petrol,Individual,Automatic,0
+Volkswagen Vento,2014,3.13,9.51,142386,Diesel,Dealer,Manual,0
+Maruti Baleno,2015,3.53,8.74,116025,Petrol,dealer,Manual,0
+Hyundai Verna,2019,9.1,13.87,65261,Diesel,Dealer,Manual,0
+Toyota Innova,2018,13.97,21.47,61531,Diesel,Dealer,Manual,0
+Mahindra Scorpio,2017,7.71,13.32,78656,diesel,Dealer,Manual,0
+Tata Nexon,2011,2.76,9.91,166258,Diesel,Dealer,Automatic,0
+Hyundai i20,2013,1.34,7.09,164163,Petrol,Dealer,Manual,0
+Maruti Baleno,2008,1.05,7.75,261406,petrol,Dealer,Automatic,0
+Renault Duster,2013,3.52,13.42,124312,Diesel,Dealer,Manual,0
+Hyundai Grand i10,2018,3.95,5.58,98098,Petrol,Dealer,Manual,0
+Hyundai Creta,2011,3.01,17.87,228226,Diesel,Dealer,Automatic,0
+Volkswagen Polo,2009,0.89,8.07,119261,CNG,dealer,Manual,0
+Ford EcoSport,2018,6.95,10.58,64912,Diesel,Dealer,Manual,0
+Maruti Ertiga,2010,1.8,11.15,109499,CNG,Individual,Manual,0
+Mahindra XUV500,2019,10.85,15.81,76511,Diesel,Dealer,Manual,0
+Maruti Ciaz,2013,2.77,9.57,126140,Diesel,Dealer,Manual,0
+Tata Nexon,2019,6.67,9.16,61022,Diesel,Dealer,Automatic,0
+Toyota Innova,2008,2.48,19.01,251902,Diesel,Dealer,Automatic,0
+Maruti Swift,2018,3.94,6.02,50648,Petrol,Individual,Manual,0
+Honda Amaze,2015,3.75,7.47,101047,Diesel,dealer,Manual,0
