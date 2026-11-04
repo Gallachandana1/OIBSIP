@@ -1,0 +1,969 @@
+Region,Date,Frequency,Estimated Unemployment Rate (%),Estimated Employed,Estimated Labour Participation Rate (%),Area,Zone
+Andhra Pradesh,31-01-2019,Monthly,6.97,3102877,39.59,Rural,South
+Andhra Pradesh,31-01-2019,Monthly,7.76,2246910,37.19,Urban,South
+Andhra Pradesh,28-02-2019,Monthly,5.47,3125911,39.51,Rural,South
+Andhra Pradesh,28-02-2019,Monthly,7.08,2263590,37.11,Urban,South
+Andhra Pradesh,31-03-2019,Monthly,7.5,3117236,40.31,Rural,South
+Andhra Pradesh,31-03-2019,Monthly,9.54,2257309,37.91,Urban,South
+Andhra Pradesh,30-04-2019,Monthly,5.32,3186172,40.13,Rural,South
+Andhra Pradesh,30-04-2019,Monthly,6.09,2307228,37.73,Urban,South
+Andhra Pradesh,31-05-2019,Monthly,6.38,2997934,38.17,Rural,South
+Andhra Pradesh,31-05-2019,Monthly,7.12,2170918,35.77,Urban,South
+Andhra Pradesh,30-06-2019,Monthly,4.81,3193207,39.95,Rural,South
+Andhra Pradesh,30-06-2019,Monthly,5.57,2312323,37.55,Urban,South
+Andhra Pradesh,31-07-2019,Monthly,7.55,3058455,39.52,Rural,South
+Andhra Pradesh,31-07-2019,Monthly,8.93,2214743,37.12,Urban,South
+Andhra Pradesh,31-08-2019,Monthly,5.66,3160932,39.79,Rural,South
+Andhra Pradesh,31-08-2019,Monthly,5.99,2288950,37.39,Urban,South
+Andhra Pradesh,30-09-2019,Monthly,5.67,3136795,39.47,Rural,South
+Andhra Pradesh,30-09-2019,Monthly,6.18,2271472,37.07,Urban,South
+Andhra Pradesh,31-10-2019,Monthly,5.69,3063481,38.85,Rural,South
+Andhra Pradesh,31-10-2019,Monthly,7.41,2218382,36.45,Urban,South
+Andhra Pradesh,30-11-2019,Monthly,6.92,3020112,38.72,Rural,South
+Andhra Pradesh,30-11-2019,Monthly,8.11,2186977,36.32,Urban,South
+Andhra Pradesh,31-12-2019,Monthly,5.13,3198196,39.86,Rural,South
+Andhra Pradesh,31-12-2019,Monthly,5.57,2315935,37.46,Urban,South
+Andhra Pradesh,31-01-2020,Monthly,6.61,3113146,39.84,Rural,South
+Andhra Pradesh,31-01-2020,Monthly,7.67,2254347,37.44,Urban,South
+Andhra Pradesh,29-02-2020,Monthly,5.93,3116806,39.46,Rural,South
+Andhra Pradesh,29-02-2020,Monthly,6.64,2256998,37.06,Urban,South
+Andhra Pradesh,31-03-2020,Monthly,7.9,3019107,39.15,Rural,South
+Andhra Pradesh,31-03-2020,Monthly,9.27,2186250,36.75,Urban,South
+Andhra Pradesh,30-04-2020,Monthly,23.41,1850377,29.59,Rural,South
+Andhra Pradesh,30-04-2020,Monthly,27.58,1339928,27.19,Urban,South
+Andhra Pradesh,31-05-2020,Monthly,18.49,2178072,32.49,Rural,South
+Andhra Pradesh,31-05-2020,Monthly,21.9,1577225,30.09,Urban,South
+Andhra Pradesh,30-06-2020,Monthly,12.56,2760514,37.65,Rural,South
+Andhra Pradesh,30-06-2020,Monthly,13.55,1998993,35.25,Urban,South
+Andhra Pradesh,31-07-2020,Monthly,7.13,3020388,38.58,Rural,South
+Andhra Pradesh,31-07-2020,Monthly,7.81,2187177,36.18,Urban,South
+Andhra Pradesh,31-08-2020,Monthly,6.98,3014289,38.68,Rural,South
+Andhra Pradesh,31-08-2020,Monthly,7.98,2182761,36.28,Urban,South
+Andhra Pradesh,30-09-2020,Monthly,9.03,3061300,39.91,Rural,South
+Andhra Pradesh,30-09-2020,Monthly,9.8,2216804,37.51,Urban,South
+Andhra Pradesh,31-10-2020,Monthly,8.39,2952150,38.31,Rural,South
+Andhra Pradesh,31-10-2020,Monthly,9.3,2137764,35.91,Urban,South
+Assam,31-01-2019,Monthly,4.92,2750275,46.65,Rural,Northeast
+Assam,31-01-2019,Monthly,5.5,1991578,44.25,Urban,Northeast
+Assam,28-02-2019,Monthly,4.85,2655924,45.16,Rural,Northeast
+Assam,28-02-2019,Monthly,5.74,1923255,42.76,Urban,Northeast
+Assam,31-03-2019,Monthly,4.6,2698082,45.69,Rural,Northeast
+Assam,31-03-2019,Monthly,5.59,1953784,43.29,Urban,Northeast
+Assam,30-04-2019,Monthly,4.45,2676154,45.0,Rural,Northeast
+Assam,30-04-2019,Monthly,4.88,1937904,42.6,Urban,Northeast
+Assam,31-05-2019,Monthly,6.29,2658067,45.66,Rural,Northeast
+Assam,31-05-2019,Monthly,6.49,1924807,43.26,Urban,Northeast
+Assam,30-06-2019,Monthly,5.36,2716848,46.17,Rural,Northeast
+Assam,30-06-2019,Monthly,6.14,1967372,43.77,Urban,Northeast
+Assam,31-07-2019,Monthly,3.87,2681083,45.14,Rural,Northeast
+Assam,31-07-2019,Monthly,4.63,1941474,42.74,Urban,Northeast
+Assam,31-08-2019,Monthly,4.78,2675885,45.61,Rural,Northeast
+Assam,31-08-2019,Monthly,6.01,1937709,43.21,Urban,Northeast
+Assam,30-09-2019,Monthly,2.95,2700499,45.06,Rural,Northeast
+Assam,30-09-2019,Monthly,3.62,1955533,42.66,Urban,Northeast
+Assam,31-10-2019,Monthly,4.77,2698369,45.72,Rural,Northeast
+Assam,31-10-2019,Monthly,5.61,1953992,43.32,Urban,Northeast
+Assam,30-11-2019,Monthly,5.7,2661016,45.34,Rural,Northeast
+Assam,30-11-2019,Monthly,5.7,1926942,42.94,Urban,Northeast
+Assam,31-12-2019,Monthly,2.54,2736938,45.38,Rural,Northeast
+Assam,31-12-2019,Monthly,2.67,1981920,42.98,Urban,Northeast
+Assam,31-01-2020,Monthly,4.56,2790378,47.37,Rural,Northeast
+Assam,31-01-2020,Monthly,5.47,2020619,44.97,Urban,Northeast
+Assam,29-02-2020,Monthly,4.37,2694457,45.64,Rural,Northeast
+Assam,29-02-2020,Monthly,5.36,1951158,43.24,Urban,Northeast
+Assam,31-03-2020,Monthly,7.96,2529460,44.6,Rural,Northeast
+Assam,31-03-2020,Monthly,9.57,1831677,42.2,Urban,Northeast
+Assam,30-04-2020,Monthly,20.5,1667890,34.48,Rural,Northeast
+Assam,30-04-2020,Monthly,23.19,1207782,32.08,Urban,Northeast
+Assam,31-05-2020,Monthly,14.22,1944445,37.25,Rural,Northeast
+Assam,31-05-2020,Monthly,16.78,1408047,34.85,Urban,Northeast
+Assam,30-06-2020,Monthly,7.27,2446478,42.65,Rural,Northeast
+Assam,30-06-2020,Monthly,7.77,1771588,40.25,Urban,Northeast
+Assam,31-07-2020,Monthly,5.56,2689802,45.76,Rural,Northeast
+Assam,31-07-2020,Monthly,5.47,1947787,43.36,Urban,Northeast
+Assam,31-08-2020,Monthly,5.71,2594922,44.27,Rural,Northeast
+Assam,31-08-2020,Monthly,6.38,1879081,41.87,Urban,Northeast
+Assam,30-09-2020,Monthly,7.42,2499355,43.54,Rural,Northeast
+Assam,30-09-2020,Monthly,8.13,1809877,41.14,Urban,Northeast
+Assam,31-10-2020,Monthly,3.94,2646778,44.67,Rural,Northeast
+Assam,31-10-2020,Monthly,5.33,1916632,42.27,Urban,Northeast
+Bihar,31-01-2019,Monthly,14.2,5324841,39.83,Rural,East
+Bihar,31-01-2019,Monthly,16.17,3855919,37.43,Urban,East
+Bihar,28-02-2019,Monthly,15.04,5251842,39.44,Rural,East
+Bihar,28-02-2019,Monthly,16.94,3803058,37.04,Urban,East
+Bihar,31-03-2019,Monthly,12.95,5334175,39.39,Rural,East
+Bihar,31-03-2019,Monthly,15.5,3862679,36.99,Urban,East
+Bihar,30-04-2019,Monthly,13.9,5157412,38.63,Rural,East
+Bihar,30-04-2019,Monthly,16.02,3734677,36.23,Urban,East
+Bihar,31-05-2019,Monthly,16.34,5170764,39.58,Rural,East
+Bihar,31-05-2019,Monthly,18.13,3744346,37.18,Urban,East
+Bihar,30-06-2019,Monthly,12.77,5418361,39.83,Rural,East
+Bihar,30-06-2019,Monthly,14.97,3923640,37.43,Urban,East
+Bihar,31-07-2019,Monthly,15.32,5231591,39.53,Rural,East
+Bihar,31-07-2019,Monthly,17.3,3788393,37.13,Urban,East
+Bihar,31-08-2019,Monthly,13.55,5192313,38.6,Rural,East
+Bihar,31-08-2019,Monthly,15.41,3759950,36.2,Urban,East
+Bihar,30-09-2019,Monthly,14.36,5301375,39.47,Rural,East
+Bihar,30-09-2019,Monthly,16.02,3838927,37.07,Urban,East
+Bihar,31-10-2019,Monthly,14.15,5417764,40.36,Rural,East
+Bihar,31-10-2019,Monthly,15.99,3923208,37.96,Urban,East
+Bihar,30-11-2019,Monthly,14.55,5117484,38.51,Rural,East
+Bihar,30-11-2019,Monthly,16.32,3705764,36.11,Urban,East
+Bihar,31-12-2019,Monthly,13.28,5391377,39.59,Rural,East
+Bihar,31-12-2019,Monthly,15.05,3904101,37.19,Urban,East
+Bihar,31-01-2020,Monthly,13.32,5353693,39.77,Rural,East
+Bihar,31-01-2020,Monthly,16.12,3876812,37.37,Urban,East
+Bihar,29-02-2020,Monthly,15.06,5214809,39.14,Rural,East
+Bihar,29-02-2020,Monthly,16.95,3776241,36.74,Urban,East
+Bihar,31-03-2020,Monthly,19.07,4614644,36.59,Rural,East
+Bihar,31-03-2020,Monthly,21.1,3341639,34.19,Urban,East
+Bihar,30-04-2020,Monthly,54.11,1921893,28.4,Rural,East
+Bihar,30-04-2020,Monthly,61.21,1391716,26.0,Urban,East
+Bihar,31-05-2020,Monthly,44.1,2653182,31.62,Rural,East
+Bihar,31-05-2020,Monthly,50.49,1921269,29.22,Urban,East
+Bihar,30-06-2020,Monthly,25.75,4080784,35.49,Rural,East
+Bihar,30-06-2020,Monthly,29.09,2955050,33.09,Urban,East
+Bihar,31-07-2020,Monthly,18.67,4945160,39.17,Rural,East
+Bihar,31-07-2020,Monthly,21.18,3580978,36.77,Urban,East
+Bihar,31-08-2020,Monthly,18.53,4930443,38.74,Rural,East
+Bihar,31-08-2020,Monthly,21.06,3570320,36.34,Urban,East
+Bihar,30-09-2020,Monthly,18.46,5281304,41.41,Rural,East
+Bihar,30-09-2020,Monthly,20.8,3824393,39.01,Urban,East
+Bihar,31-10-2020,Monthly,19.05,4912698,38.85,Rural,East
+Bihar,31-10-2020,Monthly,21.05,3557471,36.45,Urban,East
+Chhattisgarh,31-01-2019,Monthly,6.61,2085988,44.11,Rural,Central
+Chhattisgarh,31-01-2019,Monthly,6.96,1510543,41.71,Urban,Central
+Chhattisgarh,28-02-2019,Monthly,9.84,1942114,42.81,Rural,Central
+Chhattisgarh,28-02-2019,Monthly,11.51,1406358,40.41,Urban,Central
+Chhattisgarh,31-03-2019,Monthly,6.5,2129260,45.17,Rural,Central
+Chhattisgarh,31-03-2019,Monthly,7.83,1541877,42.77,Urban,Central
+Chhattisgarh,30-04-2019,Monthly,6.72,2120055,44.84,Rural,Central
+Chhattisgarh,30-04-2019,Monthly,7.08,1535212,42.44,Urban,Central
+Chhattisgarh,31-05-2019,Monthly,7.5,2048029,43.78,Rural,Central
+Chhattisgarh,31-05-2019,Monthly,8.62,1483056,41.38,Urban,Central
+Chhattisgarh,30-06-2019,Monthly,5.4,2136376,44.45,Rural,Central
+Chhattisgarh,30-06-2019,Monthly,5.57,1547031,42.05,Urban,Central
+Chhattisgarh,31-07-2019,Monthly,6.03,2091267,44.21,Rural,Central
+Chhattisgarh,31-07-2019,Monthly,7.86,1514365,41.81,Urban,Central
+Chhattisgarh,31-08-2019,Monthly,7.89,2093815,44.99,Rural,Central
+Chhattisgarh,31-08-2019,Monthly,8.75,1516210,42.59,Urban,Central
+Chhattisgarh,30-09-2019,Monthly,6.92,2061846,43.78,Rural,Central
+Chhattisgarh,30-09-2019,Monthly,8.02,1493060,41.38,Urban,Central
+Chhattisgarh,31-10-2019,Monthly,6.43,2144294,45.03,Rural,Central
+Chhattisgarh,31-10-2019,Monthly,7.03,1552765,42.63,Urban,Central
+Chhattisgarh,30-11-2019,Monthly,9.75,2055694,45.13,Rural,Central
+Chhattisgarh,30-11-2019,Monthly,10.92,1488606,42.73,Urban,Central
+Chhattisgarh,31-12-2019,Monthly,8.37,2013331,43.73,Rural,Central
+Chhattisgarh,31-12-2019,Monthly,9.68,1457930,41.33,Urban,Central
+Chhattisgarh,31-01-2020,Monthly,7.89,2092004,44.92,Rural,Central
+Chhattisgarh,31-01-2020,Monthly,8.6,1514900,42.52,Urban,Central
+Chhattisgarh,29-02-2020,Monthly,3.39,2120735,43.48,Rural,Central
+Chhattisgarh,29-02-2020,Monthly,4.16,1535704,41.08,Urban,Central
+Chhattisgarh,31-03-2020,Monthly,12.37,1844368,41.76,Rural,Central
+Chhattisgarh,31-03-2020,Monthly,13.45,1335577,39.36,Urban,Central
+Chhattisgarh,30-04-2020,Monthly,29.8,1151823,33.35,Rural,Central
+Chhattisgarh,30-04-2020,Monthly,34.24,834079,30.95,Urban,Central
+Chhattisgarh,31-05-2020,Monthly,22.16,1423121,36.97,Rural,Central
+Chhattisgarh,31-05-2020,Monthly,25.83,1030536,34.57,Urban,Central
+Chhattisgarh,30-06-2020,Monthly,13.86,1792725,41.19,Rural,Central
+Chhattisgarh,30-06-2020,Monthly,15.33,1298180,38.79,Urban,Central
+Chhattisgarh,31-07-2020,Monthly,11.03,1901623,42.43,Rural,Central
+Chhattisgarh,31-07-2020,Monthly,12.63,1377037,40.03,Urban,Central
+Chhattisgarh,31-08-2020,Monthly,9.55,2015472,43.9,Rural,Central
+Chhattisgarh,31-08-2020,Monthly,10.74,1459480,41.5,Urban,Central
+Chhattisgarh,30-09-2020,Monthly,9.15,1958427,42.93,Rural,Central
+Chhattisgarh,30-09-2020,Monthly,10.71,1418171,40.53,Urban,Central
+Chhattisgarh,31-10-2020,Monthly,8.21,2037100,44.1,Rural,Central
+Chhattisgarh,31-10-2020,Monthly,9.96,1475141,41.7,Urban,Central
+Delhi,31-01-2019,Monthly,13.14,1454198,42.65,Rural,North
+Delhi,31-01-2019,Monthly,14.97,1053039,40.25,Urban,North
+Delhi,28-02-2019,Monthly,11.18,1464168,41.95,Rural,North
+Delhi,28-02-2019,Monthly,12.73,1060259,39.55,Urban,North
+Delhi,31-03-2019,Monthly,11.72,1467384,42.49,Rural,North
+Delhi,31-03-2019,Monthly,13.75,1062589,40.09,Urban,North
+Delhi,30-04-2019,Monthly,12.86,1446944,42.24,Rural,North
+Delhi,30-04-2019,Monthly,14.14,1047787,39.84,Urban,North
+Delhi,31-05-2019,Monthly,12.42,1469919,43.05,Rural,North
+Delhi,31-05-2019,Monthly,14.97,1064424,40.65,Urban,North
+Delhi,30-06-2019,Monthly,13.18,1438011,42.42,Rural,North
+Delhi,30-06-2019,Monthly,15.59,1041318,40.02,Urban,North
+Delhi,31-07-2019,Monthly,12.7,1453440,42.3,Rural,North
+Delhi,31-07-2019,Monthly,13.99,1052491,39.9,Urban,North
+Delhi,31-08-2019,Monthly,10.74,1540186,44.07,Rural,North
+Delhi,31-08-2019,Monthly,12.27,1115307,41.67,Urban,North
+Delhi,30-09-2019,Monthly,13.49,1462525,43.03,Rural,North
+Delhi,30-09-2019,Monthly,15.29,1059069,40.63,Urban,North
+Delhi,31-10-2019,Monthly,11.42,1438371,41.68,Rural,North
+Delhi,31-10-2019,Monthly,13.53,1041579,39.28,Urban,North
+Delhi,30-11-2019,Monthly,12.84,1439932,42.28,Rural,North
+Delhi,30-11-2019,Monthly,14.38,1042710,39.88,Urban,North
+Delhi,31-12-2019,Monthly,12.46,1439410,41.95,Rural,North
+Delhi,31-12-2019,Monthly,13.64,1042332,39.55,Urban,North
+Delhi,31-01-2020,Monthly,11.73,1444353,41.99,Rural,North
+Delhi,31-01-2020,Monthly,14.14,1045911,39.59,Urban,North
+Delhi,29-02-2020,Monthly,10.92,1479722,42.59,Rural,North
+Delhi,29-02-2020,Monthly,13.38,1071522,40.19,Urban,North
+Delhi,31-03-2020,Monthly,15.29,1322670,39.87,Rural,North
+Delhi,31-03-2020,Monthly,17.47,957796,37.47,Urban,North
+Delhi,30-04-2020,Monthly,44.58,676582,32.43,Rural,North
+Delhi,30-04-2020,Monthly,50.43,489938,30.03,Urban,North
+Delhi,31-05-2020,Monthly,38.59,798998,34.57,Rural,North
+Delhi,31-05-2020,Monthly,44.3,578584,32.17,Urban,North
+Delhi,30-06-2020,Monthly,20.91,1201333,39.37,Rural,North
+Delhi,30-06-2020,Monthly,23.89,869931,36.97,Urban,North
+Delhi,31-07-2020,Monthly,15.46,1352476,40.86,Rural,North
+Delhi,31-07-2020,Monthly,17.38,979379,38.46,Urban,North
+Delhi,31-08-2020,Monthly,14.51,1394545,41.85,Rural,North
+Delhi,31-08-2020,Monthly,17.1,1009843,39.45,Urban,North
+Delhi,30-09-2020,Monthly,14.67,1377324,41.54,Rural,North
+Delhi,30-09-2020,Monthly,17.22,997372,39.14,Urban,North
+Delhi,31-10-2020,Monthly,15.0,1394544,41.92,Rural,North
+Delhi,31-10-2020,Monthly,17.1,1009842,39.52,Urban,North
+Goa,31-01-2019,Monthly,11.28,400994,40.39,Rural,West
+Goa,31-01-2019,Monthly,13.13,290375,37.99,Urban,West
+Goa,28-02-2019,Monthly,11.01,400459,40.35,Rural,West
+Goa,28-02-2019,Monthly,12.46,289987,37.95,Urban,West
+Goa,31-03-2019,Monthly,6.4,426417,40.58,Rural,West
+Goa,31-03-2019,Monthly,6.76,308784,38.18,Urban,West
+Goa,30-04-2019,Monthly,8.94,433049,42.5,Rural,West
+Goa,30-04-2019,Monthly,10.69,313587,40.1,Urban,West
+Goa,31-05-2019,Monthly,8.13,428376,41.39,Rural,West
+Goa,31-05-2019,Monthly,9.09,310204,38.99,Urban,West
+Goa,30-06-2019,Monthly,7.67,442220,42.47,Rural,West
+Goa,30-06-2019,Monthly,8.59,320229,40.07,Urban,West
+Goa,31-07-2019,Monthly,10.57,408779,40.62,Rural,West
+Goa,31-07-2019,Monthly,11.11,296012,38.22,Urban,West
+Goa,31-08-2019,Monthly,7.26,440362,42.08,Rural,West
+Goa,31-08-2019,Monthly,8.06,318883,39.68,Urban,West
+Goa,30-09-2019,Monthly,8.52,430285,41.99,Rural,West
+Goa,30-09-2019,Monthly,9.56,311586,39.59,Urban,West
+Goa,31-10-2019,Monthly,9.01,419572,41.04,Rural,West
+Goa,31-10-2019,Monthly,10.39,303828,38.64,Urban,West
+Goa,30-11-2019,Monthly,8.18,426978,41.5,Rural,West
+Goa,30-11-2019,Monthly,8.98,309190,39.1,Urban,West
+Goa,31-12-2019,Monthly,8.61,422866,41.41,Rural,West
+Goa,31-12-2019,Monthly,10.26,306213,39.01,Urban,West
+Goa,31-01-2020,Monthly,6.6,438688,42.02,Rural,West
+Goa,31-01-2020,Monthly,8.12,317671,39.62,Urban,West
+Goa,29-02-2020,Monthly,10.53,411566,41.09,Rural,West
+Goa,29-02-2020,Monthly,12.3,298030,38.69,Urban,West
+Goa,31-03-2020,Monthly,14.96,390840,41.0,Rural,West
+Goa,31-03-2020,Monthly,16.48,283022,38.6,Urban,West
+Goa,30-04-2020,Monthly,34.15,231806,32.29,Rural,West
+Goa,30-04-2020,Monthly,38.31,167859,29.89,Urban,West
+Goa,31-05-2020,Monthly,29.07,246698,31.89,Rural,West
+Goa,31-05-2020,Monthly,33.1,178644,29.49,Urban,West
+Goa,30-06-2020,Monthly,15.44,365089,38.77,Rural,West
+Goa,30-06-2020,Monthly,17.82,264374,36.37,Urban,West
+Goa,31-07-2020,Monthly,13.14,379695,39.02,Rural,West
+Goa,31-07-2020,Monthly,14.98,274951,36.62,Urban,West
+Goa,31-08-2020,Monthly,8.94,408366,40.08,Rural,West
+Goa,31-08-2020,Monthly,10.69,295713,37.68,Urban,West
+Goa,30-09-2020,Monthly,8.7,410053,40.05,Rural,West
+Goa,30-09-2020,Monthly,9.48,296935,37.65,Urban,West
+Goa,31-10-2020,Monthly,11.02,389936,39.37,Rural,West
+Goa,31-10-2020,Monthly,12.74,282368,36.97,Urban,West
+Gujarat,31-01-2019,Monthly,5.61,5944083,48.46,Rural,West
+Gujarat,31-01-2019,Monthly,5.86,4304335,46.06,Urban,West
+Gujarat,28-02-2019,Monthly,4.58,5802544,47.07,Rural,West
+Gujarat,28-02-2019,Monthly,5.17,4201842,44.67,Urban,West
+Gujarat,31-03-2019,Monthly,5.09,5747072,46.87,Rural,West
+Gujarat,31-03-2019,Monthly,5.99,4161672,44.47,Urban,West
+Gujarat,30-04-2019,Monthly,7.29,5700527,47.73,Rural,West
+Gujarat,30-04-2019,Monthly,9.11,4127968,45.33,Urban,West
+Gujarat,31-05-2019,Monthly,5.09,5917108,47.87,Rural,West
+Gujarat,31-05-2019,Monthly,5.78,4284803,45.47,Urban,West
+Gujarat,30-06-2019,Monthly,5.69,5829435,47.52,Rural,West
+Gujarat,30-06-2019,Monthly,6.37,4221315,45.12,Urban,West
+Gujarat,31-07-2019,Monthly,4.78,5824530,47.24,Rural,West
+Gujarat,31-07-2019,Monthly,5.56,4217763,44.84,Urban,West
+Gujarat,31-08-2019,Monthly,3.75,6096171,48.79,Rural,West
+Gujarat,31-08-2019,Monthly,4.55,4414468,46.39,Urban,West
+Gujarat,30-09-2019,Monthly,6.18,5831462,47.95,Rural,West
+Gujarat,30-09-2019,Monthly,7.04,4222783,45.55,Urban,West
+Gujarat,31-10-2019,Monthly,5.4,5756624,46.94,Rural,West
+Gujarat,31-10-2019,Monthly,5.84,4168590,44.54,Urban,West
+Gujarat,30-11-2019,Monthly,4.17,5755263,46.56,Rural,West
+Gujarat,30-11-2019,Monthly,5.11,4167604,44.16,Urban,West
+Gujarat,31-12-2019,Monthly,4.39,5781825,46.83,Rural,West
+Gujarat,31-12-2019,Monthly,5.82,4186838,44.43,Urban,West
+Gujarat,31-01-2020,Monthly,7.72,5804460,48.41,Rural,West
+Gujarat,31-01-2020,Monthly,8.45,4203229,46.01,Urban,West
+Gujarat,29-02-2020,Monthly,5.69,5751061,47.01,Rural,West
+Gujarat,29-02-2020,Monthly,6.61,4164561,44.61,Urban,West
+Gujarat,31-03-2020,Monthly,6.32,5583781,46.15,Rural,West
+Gujarat,31-03-2020,Monthly,7.29,4043428,43.75,Urban,West
+Gujarat,30-04-2020,Monthly,21.85,3918934,39.43,Rural,West
+Gujarat,30-04-2020,Monthly,25.49,2837848,37.03,Urban,West
+Gujarat,31-05-2020,Monthly,15.64,4352072,40.45,Rural,West
+Gujarat,31-05-2020,Monthly,17.89,3151501,38.05,Urban,West
+Gujarat,30-06-2020,Monthly,8.86,5219522,44.51,Rural,West
+Gujarat,30-06-2020,Monthly,10.22,3779654,42.11,Urban,West
+Gujarat,31-07-2020,Monthly,6.85,5559370,46.16,Rural,West
+Gujarat,31-07-2020,Monthly,8.38,4025751,43.76,Urban,West
+Gujarat,31-08-2020,Monthly,7.08,5572453,46.1,Rural,West
+Gujarat,31-08-2020,Monthly,7.89,4035225,43.7,Urban,West
+Gujarat,30-09-2020,Monthly,5.9,5762566,47.43,Rural,West
+Gujarat,30-09-2020,Monthly,7.25,4172893,45.03,Urban,West
+Gujarat,31-10-2020,Monthly,7.07,5712136,47.43,Rural,West
+Gujarat,31-10-2020,Monthly,7.74,4136374,45.03,Urban,West
+Haryana,31-01-2019,Monthly,22.34,1914150,44.46,Rural,North
+Haryana,31-01-2019,Monthly,25.53,1386108,42.06,Urban,North
+Haryana,28-02-2019,Monthly,21.03,1924422,44.04,Rural,North
+Haryana,28-02-2019,Monthly,24.46,1393547,41.64,Urban,North
+Haryana,31-03-2019,Monthly,23.66,1797573,42.67,Rural,North
+Haryana,31-03-2019,Monthly,27.27,1301690,40.27,Urban,North
+Haryana,30-04-2019,Monthly,22.37,1895306,44.04,Rural,North
+Haryana,30-04-2019,Monthly,25.25,1372463,41.64,Urban,North
+Haryana,31-05-2019,Monthly,24.18,1824348,43.54,Rural,North
+Haryana,31-05-2019,Monthly,27.95,1321080,41.14,Urban,North
+Haryana,30-06-2019,Monthly,23.85,1908505,45.15,Rural,North
+Haryana,30-06-2019,Monthly,27.06,1382020,42.75,Urban,North
+Haryana,31-07-2019,Monthly,24.26,1849973,43.84,Rural,North
+Haryana,31-07-2019,Monthly,27.67,1339636,41.44,Urban,North
+Haryana,31-08-2019,Monthly,24.14,1842121,43.52,Rural,North
+Haryana,31-08-2019,Monthly,26.62,1333950,41.12,Urban,North
+Haryana,30-09-2019,Monthly,23.45,1866185,43.88,Rural,North
+Haryana,30-09-2019,Monthly,26.91,1351376,41.48,Urban,North
+Haryana,31-10-2019,Monthly,23.36,1849803,43.67,Rural,North
+Haryana,31-10-2019,Monthly,26.56,1339512,41.27,Urban,North
+Haryana,30-11-2019,Monthly,23.89,1847805,43.66,Rural,North
+Haryana,30-11-2019,Monthly,26.99,1338066,41.26,Urban,North
+Haryana,31-12-2019,Monthly,24.16,1836998,43.74,Rural,North
+Haryana,31-12-2019,Monthly,27.91,1330240,41.34,Urban,North
+Haryana,31-01-2020,Monthly,20.91,1898465,43.19,Rural,North
+Haryana,31-01-2020,Monthly,23.62,1374751,40.79,Urban,North
+Haryana,29-02-2020,Monthly,23.03,1932374,45.34,Rural,North
+Haryana,29-02-2020,Monthly,26.88,1399306,42.94,Urban,North
+Haryana,31-03-2020,Monthly,33.94,1487304,40.83,Rural,North
+Haryana,31-03-2020,Monthly,38.24,1077013,38.43,Urban,North
+Haryana,30-04-2020,Monthly,86.4,170629,35.12,Rural,North
+Haryana,30-04-2020,Monthly,98.93,123559,32.72,Urban,North
+Haryana,31-05-2020,Monthly,75.6,446231,38.12,Rural,North
+Haryana,31-05-2020,Monthly,85.78,323133,35.72,Urban,North
+Haryana,30-06-2020,Monthly,41.12,1287408,40.52,Rural,North
+Haryana,30-06-2020,Monthly,47.28,932260,38.12,Urban,North
+Haryana,31-07-2020,Monthly,29.44,1669512,42.74,Rural,North
+Haryana,31-07-2020,Monthly,33.54,1208956,40.34,Urban,North
+Haryana,31-08-2020,Monthly,29.89,1640559,42.72,Rural,North
+Haryana,31-08-2020,Monthly,34.77,1187991,40.32,Urban,North
+Haryana,30-09-2020,Monthly,29.08,1663178,42.34,Rural,North
+Haryana,30-09-2020,Monthly,32.38,1204370,39.94,Urban,North
+Haryana,31-10-2020,Monthly,30.18,1635572,42.39,Rural,North
+Haryana,31-10-2020,Monthly,34.2,1184379,39.99,Urban,North
+Himachal Pradesh,31-01-2019,Monthly,10.86,699123,46.7,Rural,North
+Himachal Pradesh,31-01-2019,Monthly,12.48,506261,44.3,Urban,North
+Himachal Pradesh,28-02-2019,Monthly,8.57,715131,46.4,Rural,North
+Himachal Pradesh,28-02-2019,Monthly,10.24,517853,44.0,Urban,North
+Himachal Pradesh,31-03-2019,Monthly,10.97,663420,44.3,Rural,North
+Himachal Pradesh,31-03-2019,Monthly,12.57,480408,41.9,Urban,North
+Himachal Pradesh,30-04-2019,Monthly,10.96,687805,45.78,Rural,North
+Himachal Pradesh,30-04-2019,Monthly,12.66,498065,43.38,Urban,North
+Himachal Pradesh,31-05-2019,Monthly,9.82,693004,45.58,Rural,North
+Himachal Pradesh,31-05-2019,Monthly,11.18,501831,43.18,Urban,North
+Himachal Pradesh,30-06-2019,Monthly,12.89,659032,44.79,Rural,North
+Himachal Pradesh,30-06-2019,Monthly,14.59,477230,42.39,Urban,North
+Himachal Pradesh,31-07-2019,Monthly,10.0,687368,45.1,Rural,North
+Himachal Pradesh,31-07-2019,Monthly,11.15,497749,42.7,Urban,North
+Himachal Pradesh,31-08-2019,Monthly,10.79,692855,46.08,Rural,North
+Himachal Pradesh,31-08-2019,Monthly,12.07,501723,43.68,Urban,North
+Himachal Pradesh,30-09-2019,Monthly,10.76,676016,44.86,Rural,North
+Himachal Pradesh,30-09-2019,Monthly,11.4,489528,42.46,Urban,North
+Himachal Pradesh,31-10-2019,Monthly,9.52,668415,43.88,Rural,North
+Himachal Pradesh,31-10-2019,Monthly,11.2,484025,41.48,Urban,North
+Himachal Pradesh,30-11-2019,Monthly,9.41,675416,44.16,Rural,North
+Himachal Pradesh,30-11-2019,Monthly,10.38,489094,41.76,Urban,North
+Himachal Pradesh,31-12-2019,Monthly,9.98,663591,44.0,Rural,North
+Himachal Pradesh,31-12-2019,Monthly,11.44,480532,41.6,Urban,North
+Himachal Pradesh,31-01-2020,Monthly,7.98,703933,45.16,Rural,North
+Himachal Pradesh,31-01-2020,Monthly,8.46,509745,42.76,Urban,North
+Himachal Pradesh,29-02-2020,Monthly,12.26,676442,46.1,Rural,North
+Himachal Pradesh,29-02-2020,Monthly,14.66,489838,43.7,Urban,North
+Himachal Pradesh,31-03-2020,Monthly,14.17,614367,42.91,Rural,North
+Himachal Pradesh,31-03-2020,Monthly,17.08,444887,40.51,Urban,North
+Himachal Pradesh,30-04-2020,Monthly,42.93,323885,35.45,Rural,North
+Himachal Pradesh,30-04-2020,Monthly,49.55,234537,33.05,Urban,North
+Himachal Pradesh,31-05-2020,Monthly,33.98,402461,37.38,Rural,North
+Himachal Pradesh,31-05-2020,Monthly,38.65,291437,34.98,Urban,North
+Himachal Pradesh,30-06-2020,Monthly,19.18,566596,41.97,Rural,North
+Himachal Pradesh,30-06-2020,Monthly,21.3,410293,39.57,Urban,North
+Himachal Pradesh,31-07-2020,Monthly,13.03,665686,45.53,Rural,North
+Himachal Pradesh,31-07-2020,Monthly,14.73,482049,43.13,Urban,North
+Himachal Pradesh,31-08-2020,Monthly,14.38,609712,42.67,Rural,North
+Himachal Pradesh,31-08-2020,Monthly,16.42,441515,40.27,Urban,North
+Himachal Pradesh,30-09-2020,Monthly,11.84,648502,43.7,Rural,North
+Himachal Pradesh,30-09-2020,Monthly,13.2,469604,41.3,Urban,North
+Himachal Pradesh,31-10-2020,Monthly,13.89,651920,45.34,Rural,North
+Himachal Pradesh,31-10-2020,Monthly,16.05,472080,42.94,Urban,North
+Jharkhand,31-01-2019,Monthly,16.02,2334851,41.8,Rural,East
+Jharkhand,31-01-2019,Monthly,18.36,1690754,39.4,Urban,East
+Jharkhand,28-02-2019,Monthly,15.23,2452918,43.09,Rural,East
+Jharkhand,28-02-2019,Monthly,16.88,1776250,40.69,Urban,East
+Jharkhand,31-03-2019,Monthly,15.62,2402656,42.4,Rural,East
+Jharkhand,31-03-2019,Monthly,17.86,1739855,40.0,Urban,East
+Jharkhand,30-04-2019,Monthly,15.43,2478505,43.63,Rural,East
+Jharkhand,30-04-2019,Monthly,17.06,1794779,41.23,Urban,East
+Jharkhand,31-05-2019,Monthly,15.86,2376987,42.45,Rural,East
+Jharkhand,31-05-2019,Monthly,18.17,1721266,40.05,Urban,East
+Jharkhand,30-06-2019,Monthly,15.97,2342614,41.7,Rural,East
+Jharkhand,30-06-2019,Monthly,18.64,1696376,39.3,Urban,East
+Jharkhand,31-07-2019,Monthly,14.84,2479069,43.54,Rural,East
+Jharkhand,31-07-2019,Monthly,17.02,1795188,41.14,Urban,East
+Jharkhand,31-08-2019,Monthly,14.02,2494573,43.18,Rural,East
+Jharkhand,31-08-2019,Monthly,15.71,1806414,40.78,Urban,East
+Jharkhand,30-09-2019,Monthly,13.1,2565207,44.06,Rural,East
+Jharkhand,30-09-2019,Monthly,15.57,1857564,41.66,Urban,East
+Jharkhand,31-10-2019,Monthly,15.42,2449403,43.02,Rural,East
+Jharkhand,31-10-2019,Monthly,17.1,1773705,40.62,Urban,East
+Jharkhand,30-11-2019,Monthly,15.73,2414831,42.82,Rural,East
+Jharkhand,30-11-2019,Monthly,17.49,1748670,40.42,Urban,East
+Jharkhand,31-12-2019,Monthly,16.16,2321986,41.33,Rural,East
+Jharkhand,31-12-2019,Monthly,17.98,1681438,38.93,Urban,East
+Jharkhand,31-01-2020,Monthly,16.35,2397358,42.55,Rural,East
+Jharkhand,31-01-2020,Monthly,18.07,1736018,40.15,Urban,East
+Jharkhand,29-02-2020,Monthly,14.58,2394056,42.08,Rural,East
+Jharkhand,29-02-2020,Monthly,17.53,1733626,39.68,Urban,East
+Jharkhand,31-03-2020,Monthly,21.94,2097924,40.52,Rural,East
+Jharkhand,31-03-2020,Monthly,25.26,1519187,38.12,Urban,East
+Jharkhand,30-04-2020,Monthly,60.44,805199,33.28,Rural,East
+Jharkhand,30-04-2020,Monthly,68.56,583075,30.88,Urban,East
+Jharkhand,31-05-2020,Monthly,50.55,1128800,35.79,Rural,East
+Jharkhand,31-05-2020,Monthly,57.52,817407,33.39,Urban,East
+Jharkhand,30-06-2020,Monthly,26.14,1901384,38.88,Rural,East
+Jharkhand,30-06-2020,Monthly,29.24,1376865,36.48,Urban,East
+Jharkhand,31-07-2020,Monthly,19.77,2194939,41.24,Rural,East
+Jharkhand,31-07-2020,Monthly,23.05,1589439,38.84,Urban,East
+Jharkhand,31-08-2020,Monthly,18.69,2202333,40.7,Rural,East
+Jharkhand,31-08-2020,Monthly,21.34,1594792,38.3,Urban,East
+Jharkhand,30-09-2020,Monthly,18.55,2324692,42.67,Rural,East
+Jharkhand,30-09-2020,Monthly,20.99,1683398,40.27,Urban,East
+Jharkhand,31-10-2020,Monthly,20.39,2235697,41.97,Rural,East
+Jharkhand,31-10-2020,Monthly,22.63,1618953,39.57,Urban,East
+Karnataka,31-01-2019,Monthly,5.23,4821984,43.1,Rural,South
+Karnataka,31-01-2019,Monthly,6.05,3491782,40.7,Urban,South
+Karnataka,28-02-2019,Monthly,6.81,4642043,42.44,Rural,South
+Karnataka,28-02-2019,Monthly,7.76,3361480,40.04,Urban,South
+Karnataka,31-03-2019,Monthly,6.04,4939641,44.42,Rural,South
+Karnataka,31-03-2019,Monthly,6.59,3576982,42.02,Urban,South
+Karnataka,30-04-2019,Monthly,7.0,4681399,42.55,Rural,South
+Karnataka,30-04-2019,Monthly,7.81,3389979,40.15,Urban,South
+Karnataka,31-05-2019,Monthly,6.46,4595218,41.74,Rural,South
+Karnataka,31-05-2019,Monthly,7.09,3327572,39.34,Urban,South
+Karnataka,30-06-2019,Monthly,5.49,4836912,43.5,Rural,South
+Karnataka,30-06-2019,Monthly,6.64,3502592,41.1,Urban,South
+Karnataka,31-07-2019,Monthly,6.63,4807890,43.49,Rural,South
+Karnataka,31-07-2019,Monthly,7.35,3481575,41.09,Urban,South
+Karnataka,31-08-2019,Monthly,6.59,4766155,43.37,Rural,South
+Karnataka,31-08-2019,Monthly,7.77,3451353,40.97,Urban,South
+Karnataka,30-09-2019,Monthly,6.06,4768213,43.17,Rural,South
+Karnataka,30-09-2019,Monthly,7.32,3452844,40.77,Urban,South
+Karnataka,31-10-2019,Monthly,5.08,4939217,43.84,Rural,South
+Karnataka,31-10-2019,Monthly,5.77,3576675,41.44,Urban,South
+Karnataka,30-11-2019,Monthly,6.21,4840319,43.55,Rural,South
+Karnataka,30-11-2019,Monthly,6.99,3505058,41.15,Urban,South
+Karnataka,31-12-2019,Monthly,6.5,4671658,42.59,Rural,South
+Karnataka,31-12-2019,Monthly,8.01,3382925,40.19,Urban,South
+Karnataka,31-01-2020,Monthly,4.97,4773713,42.75,Rural,South
+Karnataka,31-01-2020,Monthly,6.33,3456826,40.35,Urban,South
+Karnataka,29-02-2020,Monthly,6.89,4618410,42.28,Rural,South
+Karnataka,29-02-2020,Monthly,8.14,3344365,39.88,Urban,South
+Karnataka,31-03-2020,Monthly,9.71,4425316,41.76,Rural,South
+Karnataka,31-03-2020,Monthly,11.38,3204539,39.36,Urban,South
+Karnataka,30-04-2020,Monthly,22.42,3032819,33.91,Rural,South
+Karnataka,30-04-2020,Monthly,25.32,2196179,31.51,Urban,South
+Karnataka,31-05-2020,Monthly,19.38,3408367,36.15,Rural,South
+Karnataka,31-05-2020,Monthly,21.83,2468128,33.75,Urban,South
+Karnataka,30-06-2020,Monthly,9.99,4372417,41.33,Rural,South
+Karnataka,30-06-2020,Monthly,11.51,3166233,38.93,Urban,South
+Karnataka,31-07-2020,Monthly,6.78,4756400,43.29,Rural,South
+Karnataka,31-07-2020,Monthly,8.03,3444290,40.89,Urban,South
+Karnataka,31-08-2020,Monthly,6.74,4598019,41.9,Rural,South
+Karnataka,31-08-2020,Monthly,7.61,3329600,39.5,Urban,South
+Karnataka,30-09-2020,Monthly,5.76,4588499,41.51,Rural,South
+Karnataka,30-09-2020,Monthly,6.59,3322706,39.11,Urban,South
+Karnataka,31-10-2020,Monthly,7.21,4621490,42.31,Rural,South
+Karnataka,31-10-2020,Monthly,8.5,3346596,39.91,Urban,South
+Kerala,31-01-2019,Monthly,10.88,2232240,37.23,Rural,South
+Kerala,31-01-2019,Monthly,11.83,1616449,34.83,Urban,South
+Kerala,28-02-2019,Monthly,8.52,2326044,37.71,Rural,South
+Kerala,28-02-2019,Monthly,8.86,1684376,35.31,Urban,South
+Kerala,31-03-2019,Monthly,9.61,2292252,37.79,Rural,South
+Kerala,31-03-2019,Monthly,10.81,1659906,35.39,Urban,South
+Kerala,30-04-2019,Monthly,8.3,2264993,36.98,Rural,South
+Kerala,30-04-2019,Monthly,9.44,1640167,34.58,Urban,South
+Kerala,31-05-2019,Monthly,8.14,2352100,38.35,Rural,South
+Kerala,31-05-2019,Monthly,10.23,1703245,35.95,Urban,South
+Kerala,30-06-2019,Monthly,11.13,2201535,36.94,Rural,South
+Kerala,30-06-2019,Monthly,12.08,1594215,34.54,Urban,South
+Kerala,31-07-2019,Monthly,8.4,2321324,37.91,Rural,South
+Kerala,31-07-2019,Monthly,9.91,1680958,35.51,Urban,South
+Kerala,31-08-2019,Monthly,10.67,2314157,38.84,Rural,South
+Kerala,31-08-2019,Monthly,12.97,1675768,36.44,Urban,South
+Kerala,30-09-2019,Monthly,9.0,2271503,37.09,Rural,South
+Kerala,30-09-2019,Monthly,10.25,1644881,34.69,Urban,South
+Kerala,31-10-2019,Monthly,9.79,2280697,37.67,Rural,South
+Kerala,31-10-2019,Monthly,11.01,1651539,35.27,Urban,South
+Kerala,30-11-2019,Monthly,8.98,2237769,36.76,Rural,South
+Kerala,30-11-2019,Monthly,10.11,1620453,34.36,Urban,South
+Kerala,31-12-2019,Monthly,8.85,2363776,38.84,Rural,South
+Kerala,31-12-2019,Monthly,10.26,1711700,36.44,Urban,South
+Kerala,31-01-2020,Monthly,9.07,2299572,37.58,Rural,South
+Kerala,31-01-2020,Monthly,9.91,1665208,35.18,Urban,South
+Kerala,29-02-2020,Monthly,12.52,2170441,36.98,Rural,South
+Kerala,29-02-2020,Monthly,13.71,1571698,34.58,Urban,South
+Kerala,31-03-2020,Monthly,13.58,2157826,37.48,Rural,South
+Kerala,31-03-2020,Monthly,16.08,1562564,35.08,Urban,South
+Kerala,30-04-2020,Monthly,36.4,1178459,28.49,Rural,South
+Kerala,30-04-2020,Monthly,41.35,853367,26.09,Urban,South
+Kerala,31-05-2020,Monthly,30.92,1361121,30.11,Rural,South
+Kerala,31-05-2020,Monthly,35.11,985640,27.71,Urban,South
+Kerala,30-06-2020,Monthly,17.99,1905166,35.12,Rural,South
+Kerala,30-06-2020,Monthly,21.22,1379603,32.72,Urban,South
+Kerala,31-07-2020,Monthly,11.28,2169553,36.64,Rural,South
+Kerala,31-07-2020,Monthly,13.26,1571056,34.24,Urban,South
+Kerala,31-08-2020,Monthly,12.39,2127440,36.21,Rural,South
+Kerala,31-08-2020,Monthly,13.72,1540560,33.81,Urban,South
+Kerala,30-09-2020,Monthly,11.99,2154063,36.56,Rural,South
+Kerala,30-09-2020,Monthly,13.24,1559839,34.16,Urban,South
+Kerala,31-10-2020,Monthly,12.65,2243156,38.26,Rural,South
+Kerala,31-10-2020,Monthly,13.67,1624354,35.86,Urban,South
+Madhya Pradesh,31-01-2019,Monthly,7.49,5254225,41.96,Rural,Central
+Madhya Pradesh,31-01-2019,Monthly,7.83,3804784,39.56,Urban,Central
+Madhya Pradesh,28-02-2019,Monthly,7.04,5087057,40.85,Rural,Central
+Madhya Pradesh,28-02-2019,Monthly,8.89,3683731,38.45,Urban,Central
+Madhya Pradesh,31-03-2019,Monthly,6.04,5157664,40.86,Rural,Central
+Madhya Pradesh,31-03-2019,Monthly,7.3,3734860,38.46,Urban,Central
+Madhya Pradesh,30-04-2019,Monthly,6.74,5026934,40.14,Rural,Central
+Madhya Pradesh,30-04-2019,Monthly,7.96,3640193,37.74,Urban,Central
+Madhya Pradesh,31-05-2019,Monthly,6.37,5184197,41.0,Rural,Central
+Madhya Pradesh,31-05-2019,Monthly,6.47,3754073,38.6,Urban,Central
+Madhya Pradesh,30-06-2019,Monthly,8.71,4998054,40.65,Rural,Central
+Madhya Pradesh,30-06-2019,Monthly,9.64,3619280,38.25,Urban,Central
+Madhya Pradesh,31-07-2019,Monthly,4.76,4971825,38.94,Rural,Central
+Madhya Pradesh,31-07-2019,Monthly,6.09,3600287,36.54,Urban,Central
+Madhya Pradesh,31-08-2019,Monthly,5.16,5249643,41.27,Rural,Central
+Madhya Pradesh,31-08-2019,Monthly,6.52,3801466,38.87,Urban,Central
+Madhya Pradesh,30-09-2019,Monthly,5.74,5284240,41.4,Rural,Central
+Madhya Pradesh,30-09-2019,Monthly,5.66,3826518,39.0,Urban,Central
+Madhya Pradesh,31-10-2019,Monthly,7.41,5054938,40.62,Rural,Central
+Madhya Pradesh,31-10-2019,Monthly,8.65,3660472,38.22,Urban,Central
+Madhya Pradesh,30-11-2019,Monthly,5.49,5135677,40.15,Rural,Central
+Madhya Pradesh,30-11-2019,Monthly,5.6,3718939,37.75,Urban,Central
+Madhya Pradesh,31-12-2019,Monthly,6.18,5160465,40.98,Rural,Central
+Madhya Pradesh,31-12-2019,Monthly,6.89,3736888,38.58,Urban,Central
+Madhya Pradesh,31-01-2020,Monthly,5.68,5342367,41.86,Rural,Central
+Madhya Pradesh,31-01-2020,Monthly,6.02,3868611,39.46,Urban,Central
+Madhya Pradesh,29-02-2020,Monthly,7.41,5132443,41.07,Rural,Central
+Madhya Pradesh,29-02-2020,Monthly,8.46,3716597,38.67,Urban,Central
+Madhya Pradesh,31-03-2020,Monthly,9.81,4867605,40.36,Rural,Central
+Madhya Pradesh,31-03-2020,Monthly,11.1,3524818,37.96,Urban,Central
+Madhya Pradesh,30-04-2020,Monthly,26.15,3066538,31.47,Rural,Central
+Madhya Pradesh,30-04-2020,Monthly,29.37,2220597,29.07,Urban,Central
+Madhya Pradesh,31-05-2020,Monthly,20.51,3613389,34.44,Rural,Central
+Madhya Pradesh,31-05-2020,Monthly,23.65,2616592,32.04,Urban,Central
+Madhya Pradesh,30-06-2020,Monthly,12.06,4381869,37.36,Rural,Central
+Madhya Pradesh,30-06-2020,Monthly,14.27,3173077,34.96,Urban,Central
+Madhya Pradesh,31-07-2020,Monthly,7.43,4735342,38.31,Rural,Central
+Madhya Pradesh,31-07-2020,Monthly,8.58,3429041,35.91,Urban,Central
+Madhya Pradesh,31-08-2020,Monthly,8.02,4681176,37.89,Rural,Central
+Madhya Pradesh,31-08-2020,Monthly,8.79,3389817,35.49,Urban,Central
+Madhya Pradesh,30-09-2020,Monthly,9.61,4891454,40.17,Rural,Central
+Madhya Pradesh,30-09-2020,Monthly,10.14,3542087,37.77,Urban,Central
+Madhya Pradesh,31-10-2020,Monthly,7.07,4956912,39.79,Rural,Central
+Madhya Pradesh,31-10-2020,Monthly,8.82,3589488,37.39,Urban,Central
+Maharashtra,31-01-2019,Monthly,6.57,9546762,44.27,Rural,West
+Maharashtra,31-01-2019,Monthly,7.54,6913173,41.87,Urban,West
+Maharashtra,28-02-2019,Monthly,6.03,9784226,45.22,Rural,West
+Maharashtra,28-02-2019,Monthly,7.08,7085129,42.82,Urban,West
+Maharashtra,31-03-2019,Monthly,5.71,9661434,44.65,Rural,West
+Maharashtra,31-03-2019,Monthly,6.6,6996210,42.25,Urban,West
+Maharashtra,30-04-2019,Monthly,5.39,9826981,44.98,Rural,West
+Maharashtra,30-04-2019,Monthly,6.24,7116089,42.58,Urban,West
+Maharashtra,31-05-2019,Monthly,5.48,9925686,45.66,Rural,West
+Maharashtra,31-05-2019,Monthly,6.21,7187565,43.26,Urban,West
+Maharashtra,30-06-2019,Monthly,7.59,9736988,45.94,Rural,West
+Maharashtra,30-06-2019,Monthly,9.59,7050922,43.54,Urban,West
+Maharashtra,31-07-2019,Monthly,6.74,9629599,44.68,Rural,West
+Maharashtra,31-07-2019,Monthly,7.79,6973157,42.28,Urban,West
+Maharashtra,31-08-2019,Monthly,7.32,9750623,45.71,Rural,West
+Maharashtra,31-08-2019,Monthly,8.82,7060796,43.31,Urban,West
+Maharashtra,30-09-2019,Monthly,7.91,9620733,45.36,Rural,West
+Maharashtra,30-09-2019,Monthly,9.19,6966737,42.96,Urban,West
+Maharashtra,31-10-2019,Monthly,8.02,9568043,45.36,Rural,West
+Maharashtra,31-10-2019,Monthly,9.15,6928582,42.96,Urban,West
+Maharashtra,30-11-2019,Monthly,6.09,9746978,44.81,Rural,West
+Maharashtra,30-11-2019,Monthly,6.22,7058157,42.41,Urban,West
+Maharashtra,31-12-2019,Monthly,7.21,9585021,44.74,Rural,West
+Maharashtra,31-12-2019,Monthly,8.02,6940877,42.34,Urban,West
+Maharashtra,31-01-2020,Monthly,8.16,9610435,45.55,Rural,West
+Maharashtra,31-01-2020,Monthly,10.08,6959281,43.15,Urban,West
+Maharashtra,29-02-2020,Monthly,6.2,9768202,45.3,Rural,West
+Maharashtra,29-02-2020,Monthly,7.57,7073525,42.9,Urban,West
+Maharashtra,31-03-2020,Monthly,9.12,8908972,42.47,Rural,West
+Maharashtra,31-03-2020,Monthly,10.18,6451324,40.07,Urban,West
+Maharashtra,30-04-2020,Monthly,23.84,6302207,36.66,Rural,West
+Maharashtra,30-04-2020,Monthly,27.15,4563667,34.26,Urban,West
+Maharashtra,31-05-2020,Monthly,20.87,6885853,38.34,Rural,West
+Maharashtra,31-05-2020,Monthly,24.02,4986307,35.94,Urban,West
+Maharashtra,30-06-2020,Monthly,13.26,8465010,42.37,Rural,West
+Maharashtra,30-06-2020,Monthly,14.54,6129834,39.97,Urban,West
+Maharashtra,31-07-2020,Monthly,9.23,9031108,43.06,Rural,West
+Maharashtra,31-07-2020,Monthly,9.74,6539768,40.66,Urban,West
+Maharashtra,31-08-2020,Monthly,9.99,9437313,45.43,Rural,West
+Maharashtra,31-08-2020,Monthly,10.73,6833917,43.03,Urban,West
+Maharashtra,30-09-2020,Monthly,8.32,9367724,44.53,Rural,West
+Maharashtra,30-09-2020,Monthly,9.56,6783524,42.13,Urban,West
+Maharashtra,31-10-2020,Monthly,7.79,9590788,45.26,Rural,West
+Maharashtra,31-10-2020,Monthly,9.52,6945054,42.86,Urban,West
+Odisha,31-01-2019,Monthly,6.82,2778363,38.12,Rural,East
+Odisha,31-01-2019,Monthly,8.01,2011918,35.72,Urban,East
+Odisha,28-02-2019,Monthly,6.14,2924774,39.5,Rural,East
+Odisha,28-02-2019,Monthly,6.2,2117939,37.1,Urban,East
+Odisha,31-03-2019,Monthly,4.88,3100530,41.33,Rural,East
+Odisha,31-03-2019,Monthly,4.86,2245211,38.93,Urban,East
+Odisha,30-04-2019,Monthly,5.76,3010140,40.78,Rural,East
+Odisha,30-04-2019,Monthly,6.42,2179756,38.38,Urban,East
+Odisha,31-05-2019,Monthly,6.0,2898458,39.37,Rural,East
+Odisha,31-05-2019,Monthly,7.34,2098883,36.97,Urban,East
+Odisha,30-06-2019,Monthly,4.42,3012231,40.06,Rural,East
+Odisha,30-06-2019,Monthly,5.1,2181270,37.66,Urban,East
+Odisha,31-07-2019,Monthly,5.22,2971311,40.12,Rural,East
+Odisha,31-07-2019,Monthly,6.7,2151639,37.72,Urban,East
+Odisha,31-08-2019,Monthly,6.06,3118402,42.06,Rural,East
+Odisha,31-08-2019,Monthly,6.8,2258153,39.66,Urban,East
+Odisha,30-09-2019,Monthly,6.96,2954299,40.59,Rural,East
+Odisha,30-09-2019,Monthly,7.86,2139319,38.19,Urban,East
+Odisha,31-10-2019,Monthly,6.03,2979794,40.37,Rural,East
+Odisha,31-10-2019,Monthly,7.26,2157782,37.97,Urban,East
+Odisha,30-11-2019,Monthly,6.73,2946479,40.34,Rural,East
+Odisha,30-11-2019,Monthly,7.87,2133657,37.94,Urban,East
+Odisha,31-12-2019,Monthly,7.08,2965144,40.68,Rural,East
+Odisha,31-12-2019,Monthly,8.12,2147173,38.28,Urban,East
+Odisha,31-01-2020,Monthly,8.1,2891296,40.29,Rural,East
+Odisha,31-01-2020,Monthly,9.15,2093697,37.89,Urban,East
+Odisha,29-02-2020,Monthly,7.05,2874665,39.57,Rural,East
+Odisha,29-02-2020,Monthly,8.52,2081654,37.17,Urban,East
+Odisha,31-03-2020,Monthly,8.17,2931445,40.53,Rural,East
+Odisha,31-03-2020,Monthly,8.55,2122771,38.13,Urban,East
+Odisha,30-04-2020,Monthly,24.54,1805800,31.0,Rural,East
+Odisha,30-04-2020,Monthly,27.58,1307648,28.6,Urban,East
+Odisha,31-05-2020,Monthly,22.56,1957324,32.65,Rural,East
+Odisha,31-05-2020,Monthly,25.3,1417372,30.25,Urban,East
+Odisha,30-06-2020,Monthly,11.92,2643177,38.55,Rural,East
+Odisha,30-06-2020,Monthly,14.03,1914025,36.15,Urban,East
+Odisha,31-07-2020,Monthly,9.07,2734982,38.61,Rural,East
+Odisha,31-07-2020,Monthly,10.91,1980504,36.21,Urban,East
+Odisha,31-08-2020,Monthly,7.9,2885089,39.79,Rural,East
+Odisha,31-08-2020,Monthly,8.84,2089203,37.39,Urban,East
+Odisha,30-09-2020,Monthly,9.82,2829302,39.89,Rural,East
+Odisha,30-09-2020,Monthly,10.64,2048805,37.49,Urban,East
+Odisha,31-10-2020,Monthly,9.26,2746383,38.54,Rural,East
+Odisha,31-10-2020,Monthly,10.44,1988760,36.14,Urban,East
+Punjab,31-01-2019,Monthly,9.95,2413575,43.3,Rural,North
+Punjab,31-01-2019,Monthly,10.57,1747761,40.9,Urban,North
+Punjab,28-02-2019,Monthly,9.6,2347286,42.21,Rural,North
+Punjab,28-02-2019,Monthly,10.98,1699759,39.81,Urban,North
+Punjab,31-03-2019,Monthly,11.68,2253226,41.52,Rural,North
+Punjab,31-03-2019,Monthly,13.36,1631647,39.12,Urban,North
+Punjab,30-04-2019,Monthly,8.97,2300239,41.14,Rural,North
+Punjab,30-04-2019,Monthly,10.09,1665691,38.74,Urban,North
+Punjab,31-05-2019,Monthly,11.97,2334712,43.01,Rural,North
+Punjab,31-05-2019,Monthly,13.43,1690653,40.61,Urban,North
+Punjab,30-06-2019,Monthly,11.11,2295680,41.94,Rural,North
+Punjab,30-06-2019,Monthly,12.59,1662388,39.54,Urban,North
+Punjab,31-07-2019,Monthly,8.47,2308195,40.88,Rural,North
+Punjab,31-07-2019,Monthly,9.57,1671451,38.48,Urban,North
+Punjab,31-08-2019,Monthly,11.87,2322970,42.65,Rural,North
+Punjab,31-08-2019,Monthly,13.35,1682151,40.25,Urban,North
+Punjab,30-09-2019,Monthly,10.58,2330032,42.42,Rural,North
+Punjab,30-09-2019,Monthly,12.75,1687265,40.02,Urban,North
+Punjab,31-10-2019,Monthly,9.1,2351856,41.98,Rural,North
+Punjab,31-10-2019,Monthly,10.12,1703068,39.58,Urban,North
+Punjab,30-11-2019,Monthly,9.15,2321090,41.32,Rural,North
+Punjab,30-11-2019,Monthly,10.1,1680790,38.92,Urban,North
+Punjab,31-12-2019,Monthly,11.24,2241456,40.94,Rural,North
+Punjab,31-12-2019,Monthly,12.3,1623124,38.54,Urban,North
+Punjab,31-01-2020,Monthly,8.54,2361584,42.02,Rural,North
+Punjab,31-01-2020,Monthly,10.25,1710112,39.62,Urban,North
+Punjab,29-02-2020,Monthly,10.3,2276979,41.13,Rural,North
+Punjab,29-02-2020,Monthly,11.08,1648847,38.73,Urban,North
+Punjab,31-03-2020,Monthly,12.61,2222989,41.15,Rural,North
+Punjab,31-03-2020,Monthly,13.8,1609751,38.75,Urban,North
+Punjab,30-04-2020,Monthly,37.7,1232635,33.49,Rural,North
+Punjab,30-04-2020,Monthly,43.52,892598,31.09,Urban,North
+Punjab,31-05-2020,Monthly,32.38,1425948,34.93,Rural,North
+Punjab,31-05-2020,Monthly,36.83,1032583,32.53,Urban,North
+Punjab,30-06-2020,Monthly,17.27,1969341,38.87,Rural,North
+Punjab,30-06-2020,Monthly,19.41,1426075,36.47,Urban,North
+Punjab,31-07-2020,Monthly,11.33,2230936,40.77,Rural,North
+Punjab,31-07-2020,Monthly,12.34,1615506,38.37,Urban,North
+Punjab,31-08-2020,Monthly,12.3,2288590,42.32,Rural,North
+Punjab,31-08-2020,Monthly,13.39,1657254,39.92,Urban,North
+Punjab,30-09-2020,Monthly,11.6,2345855,43.04,Rural,North
+Punjab,30-09-2020,Monthly,12.76,1698722,40.64,Urban,North
+Punjab,31-10-2020,Monthly,12.91,2222696,41.66,Rural,North
+Punjab,31-10-2020,Monthly,14.59,1609538,39.26,Urban,North
+Rajasthan,31-01-2019,Monthly,12.98,4049506,41.58,Rural,North
+Rajasthan,31-01-2019,Monthly,14.68,2932401,39.18,Urban,North
+Rajasthan,28-02-2019,Monthly,12.28,3984391,40.6,Rural,North
+Rajasthan,28-02-2019,Monthly,13.85,2885249,38.2,Urban,North
+Rajasthan,31-03-2019,Monthly,11.84,4242120,43.01,Rural,North
+Rajasthan,31-03-2019,Monthly,13.76,3071880,40.61,Urban,North
+Rajasthan,30-04-2019,Monthly,13.25,4161375,43.0,Rural,North
+Rajasthan,30-04-2019,Monthly,14.9,3013409,40.6,Urban,North
+Rajasthan,31-05-2019,Monthly,11.89,4014448,40.89,Rural,North
+Rajasthan,31-05-2019,Monthly,13.68,2907014,38.49,Urban,North
+Rajasthan,30-06-2019,Monthly,12.43,4000070,41.08,Rural,North
+Rajasthan,30-06-2019,Monthly,14.92,2896602,38.68,Urban,North
+Rajasthan,31-07-2019,Monthly,13.47,3926100,40.46,Rural,North
+Rajasthan,31-07-2019,Monthly,15.03,2843037,38.06,Urban,North
+Rajasthan,31-08-2019,Monthly,10.39,4207025,42.0,Rural,North
+Rajasthan,31-08-2019,Monthly,12.17,3046466,39.6,Urban,North
+Rajasthan,30-09-2019,Monthly,14.7,4002331,42.04,Rural,North
+Rajasthan,30-09-2019,Monthly,16.31,2898240,39.64,Urban,North
+Rajasthan,31-10-2019,Monthly,13.14,4038347,41.76,Rural,North
+Rajasthan,31-10-2019,Monthly,15.49,2924320,39.36,Urban,North
+Rajasthan,30-11-2019,Monthly,12.61,3941006,40.57,Rural,North
+Rajasthan,30-11-2019,Monthly,14.75,2853832,38.17,Urban,North
+Rajasthan,31-12-2019,Monthly,12.15,4205472,42.69,Rural,North
+Rajasthan,31-12-2019,Monthly,13.92,3045341,40.29,Urban,North
+Rajasthan,31-01-2020,Monthly,12.07,4099566,41.45,Rural,North
+Rajasthan,31-01-2020,Monthly,13.59,2968651,39.05,Urban,North
+Rajasthan,29-02-2020,Monthly,14.23,4006564,41.81,Rural,North
+Rajasthan,29-02-2020,Monthly,16.28,2901305,39.41,Urban,North
+Rajasthan,31-03-2020,Monthly,17.8,3644720,40.05,Rural,North
+Rajasthan,31-03-2020,Monthly,20.99,2639280,37.65,Urban,North
+Rajasthan,30-04-2020,Monthly,49.08,1746526,32.67,Rural,North
+Rajasthan,30-04-2020,Monthly,56.12,1264725,30.27,Urban,North
+Rajasthan,31-05-2020,Monthly,39.73,2125677,32.94,Rural,North
+Rajasthan,31-05-2020,Monthly,46.07,1539283,30.54,Urban,North
+Rajasthan,30-06-2020,Monthly,20.89,3443598,39.31,Rural,North
+Rajasthan,30-06-2020,Monthly,23.81,2493639,36.91,Urban,North
+Rajasthan,31-07-2020,Monthly,16.89,3990638,42.82,Rural,North
+Rajasthan,31-07-2020,Monthly,18.73,2889772,40.42,Urban,North
+Rajasthan,31-08-2020,Monthly,16.01,3808707,40.75,Rural,North
+Rajasthan,31-08-2020,Monthly,18.71,2758029,38.35,Urban,North
+Rajasthan,30-09-2020,Monthly,16.63,3830811,41.08,Rural,North
+Rajasthan,30-09-2020,Monthly,18.38,2774035,38.68,Urban,North
+Rajasthan,31-10-2020,Monthly,15.51,3772045,40.22,Rural,North
+Rajasthan,31-10-2020,Monthly,18.19,2731480,37.82,Urban,North
+Tamil Nadu,31-01-2019,Monthly,7.01,6114884,43.29,Rural,South
+Tamil Nadu,31-01-2019,Monthly,8.14,4428019,40.89,Urban,South
+Tamil Nadu,28-02-2019,Monthly,6.92,6215257,43.95,Rural,South
+Tamil Nadu,28-02-2019,Monthly,8.01,4500704,41.55,Urban,South
+Tamil Nadu,31-03-2019,Monthly,6.75,5964861,42.25,Rural,South
+Tamil Nadu,31-03-2019,Monthly,7.44,4319382,39.85,Urban,South
+Tamil Nadu,30-04-2019,Monthly,5.67,6144486,43.15,Rural,South
+Tamil Nadu,30-04-2019,Monthly,6.62,4449455,40.75,Urban,South
+Tamil Nadu,31-05-2019,Monthly,7.37,6175228,43.72,Rural,South
+Tamil Nadu,31-05-2019,Monthly,7.78,4471717,41.32,Urban,South
+Tamil Nadu,30-06-2019,Monthly,6.85,5883597,41.72,Rural,South
+Tamil Nadu,30-06-2019,Monthly,7.47,4260535,39.32,Urban,South
+Tamil Nadu,31-07-2019,Monthly,5.58,6284716,43.78,Rural,South
+Tamil Nadu,31-07-2019,Monthly,6.36,4551001,41.38,Urban,South
+Tamil Nadu,31-08-2019,Monthly,6.15,6308850,44.49,Rural,South
+Tamil Nadu,31-08-2019,Monthly,7.99,4568477,42.09,Urban,South
+Tamil Nadu,30-09-2019,Monthly,7.49,6067297,43.03,Rural,South
+Tamil Nadu,30-09-2019,Monthly,7.71,4393560,40.63,Urban,South
+Tamil Nadu,31-10-2019,Monthly,6.33,6131258,43.06,Rural,South
+Tamil Nadu,31-10-2019,Monthly,6.54,4439877,40.66,Urban,South
+Tamil Nadu,30-11-2019,Monthly,7.34,6105823,43.3,Rural,South
+Tamil Nadu,30-11-2019,Monthly,8.1,4421458,40.9,Urban,South
+Tamil Nadu,31-12-2019,Monthly,7.95,5872535,42.11,Rural,South
+Tamil Nadu,31-12-2019,Monthly,8.93,4252526,39.71,Urban,South
+Tamil Nadu,31-01-2020,Monthly,5.15,6199720,43.12,Rural,South
+Tamil Nadu,31-01-2020,Monthly,5.92,4489452,40.72,Urban,South
+Tamil Nadu,29-02-2020,Monthly,7.73,6162977,43.91,Rural,South
+Tamil Nadu,29-02-2020,Monthly,7.99,4462845,41.51,Urban,South
+Tamil Nadu,31-03-2020,Monthly,8.44,5481121,39.83,Rural,South
+Tamil Nadu,31-03-2020,Monthly,9.9,3969087,37.43,Urban,South
+Tamil Nadu,30-04-2020,Monthly,25.4,3743394,33.81,Rural,South
+Tamil Nadu,30-04-2020,Monthly,28.56,2710734,31.41,Urban,South
+Tamil Nadu,31-05-2020,Monthly,21.48,4202721,36.06,Rural,South
+Tamil Nadu,31-05-2020,Monthly,24.91,3043349,33.66,Urban,South
+Tamil Nadu,30-06-2020,Monthly,13.27,5251400,40.37,Rural,South
+Tamil Nadu,30-06-2020,Monthly,15.54,3802738,37.97,Urban,South
+Tamil Nadu,31-07-2020,Monthly,8.28,5807689,41.72,Rural,South
+Tamil Nadu,31-07-2020,Monthly,9.12,4205567,39.32,Urban,South
+Tamil Nadu,31-08-2020,Monthly,6.95,5793809,41.13,Rural,South
+Tamil Nadu,31-08-2020,Monthly,8.23,4195516,38.73,Urban,South
+Tamil Nadu,30-09-2020,Monthly,7.98,6046242,43.26,Rural,South
+Tamil Nadu,30-09-2020,Monthly,8.79,4378313,40.86,Urban,South
+Tamil Nadu,31-10-2020,Monthly,8.86,5767163,42.03,Rural,South
+Tamil Nadu,31-10-2020,Monthly,11.0,4176222,39.63,Urban,South
+Telangana,31-01-2019,Monthly,8.41,3684465,54.72,Rural,South
+Telangana,31-01-2019,Monthly,9.78,2668061,52.32,Urban,South
+Telangana,28-02-2019,Monthly,6.85,3846603,56.45,Rural,South
+Telangana,28-02-2019,Monthly,8.29,2785471,54.05,Urban,South
+Telangana,31-03-2019,Monthly,6.33,3762598,54.66,Rural,South
+Telangana,31-03-2019,Monthly,7.36,2724639,52.26,Urban,South
+Telangana,30-04-2019,Monthly,4.95,3851590,55.35,Rural,South
+Telangana,30-04-2019,Monthly,5.63,2789083,52.95,Urban,South
+Telangana,31-05-2019,Monthly,4.11,3833071,54.42,Rural,South
+Telangana,31-05-2019,Monthly,5.12,2775672,52.02,Urban,South
+Telangana,30-06-2019,Monthly,4.28,3905186,55.63,Rural,South
+Telangana,30-06-2019,Monthly,4.83,2827893,53.23,Urban,South
+Telangana,31-07-2019,Monthly,6.91,3805404,55.78,Rural,South
+Telangana,31-07-2019,Monthly,7.65,2755637,53.38,Urban,South
+Telangana,31-08-2019,Monthly,7.06,3732246,54.59,Rural,South
+Telangana,31-08-2019,Monthly,7.76,2702661,52.19,Urban,South
+Telangana,30-09-2019,Monthly,5.54,3824732,55.0,Rural,South
+Telangana,30-09-2019,Monthly,6.44,2769633,52.6,Urban,South
+Telangana,31-10-2019,Monthly,5.86,3922870,56.93,Rural,South
+Telangana,31-10-2019,Monthly,7.65,2840698,54.53,Urban,South
+Telangana,30-11-2019,Monthly,5.54,3907659,55.94,Rural,South
+Telangana,30-11-2019,Monthly,5.86,2829684,53.54,Urban,South
+Telangana,31-12-2019,Monthly,7.85,3776754,55.61,Rural,South
+Telangana,31-12-2019,Monthly,8.73,2734891,53.21,Urban,South
+Telangana,31-01-2020,Monthly,5.81,3793308,54.53,Rural,South
+Telangana,31-01-2020,Monthly,5.84,2746878,52.13,Urban,South
+Telangana,29-02-2020,Monthly,4.54,3761418,53.63,Rural,South
+Telangana,29-02-2020,Monthly,5.35,2723785,51.23,Urban,South
+Telangana,31-03-2020,Monthly,8.25,3622554,53.58,Rural,South
+Telangana,31-03-2020,Monthly,9.08,2623228,51.18,Urban,South
+Telangana,30-04-2020,Monthly,23.36,2499097,44.93,Rural,South
+Telangana,30-04-2020,Monthly,26.5,1809690,42.53,Urban,South
+Telangana,31-05-2020,Monthly,18.61,2830325,47.73,Rural,South
+Telangana,31-05-2020,Monthly,20.83,2049546,45.33,Urban,South
+Telangana,30-06-2020,Monthly,11.27,3453053,52.99,Rural,South
+Telangana,30-06-2020,Monthly,12.65,2500487,50.59,Urban,South
+Telangana,31-07-2020,Monthly,7.93,3619404,53.29,Rural,South
+Telangana,31-07-2020,Monthly,8.91,2620947,50.89,Urban,South
+Telangana,31-08-2020,Monthly,8.02,3644878,53.8,Rural,South
+Telangana,31-08-2020,Monthly,8.47,2639394,51.4,Urban,South
+Telangana,30-09-2020,Monthly,8.89,3641840,54.34,Rural,South
+Telangana,30-09-2020,Monthly,9.88,2637195,51.94,Urban,South
+Telangana,31-10-2020,Monthly,7.32,3833137,56.41,Rural,South
+Telangana,31-10-2020,Monthly,8.61,2775720,54.01,Urban,South
+Uttar Pradesh,31-01-2019,Monthly,12.21,11144415,40.5,Rural,North
+Uttar Pradesh,31-01-2019,Monthly,13.98,8070093,38.1,Urban,North
+Uttar Pradesh,28-02-2019,Monthly,10.56,10912404,39.22,Rural,North
+Uttar Pradesh,28-02-2019,Monthly,12.31,7902085,36.82,Urban,North
+Uttar Pradesh,31-03-2019,Monthly,11.27,11008767,39.52,Rural,North
+Uttar Pradesh,31-03-2019,Monthly,12.18,7971865,37.12,Urban,North
+Uttar Pradesh,30-04-2019,Monthly,13.23,11007029,40.52,Rural,North
+Uttar Pradesh,30-04-2019,Monthly,14.6,7970607,38.12,Urban,North
+Uttar Pradesh,31-05-2019,Monthly,12.63,10853100,39.71,Rural,North
+Uttar Pradesh,31-05-2019,Monthly,13.8,7859141,37.31,Urban,North
+Uttar Pradesh,30-06-2019,Monthly,10.77,11441938,40.72,Rural,North
+Uttar Pradesh,30-06-2019,Monthly,11.59,8285541,38.32,Urban,North
+Uttar Pradesh,31-07-2019,Monthly,10.0,11205907,39.85,Rural,North
+Uttar Pradesh,31-07-2019,Monthly,11.97,8114623,37.45,Urban,North
+Uttar Pradesh,31-08-2019,Monthly,13.56,10820524,39.88,Rural,North
+Uttar Pradesh,31-08-2019,Monthly,15.08,7835551,37.48,Urban,North
+Uttar Pradesh,30-09-2019,Monthly,9.79,10976743,38.79,Rural,North
+Uttar Pradesh,30-09-2019,Monthly,10.41,7948675,36.39,Urban,North
+Uttar Pradesh,31-10-2019,Monthly,9.76,11699743,41.21,Rural,North
+Uttar Pradesh,31-10-2019,Monthly,10.36,8472228,38.81,Urban,North
+Uttar Pradesh,30-11-2019,Monthly,10.72,11847043,42.25,Rural,North
+Uttar Pradesh,30-11-2019,Monthly,11.59,8578893,39.85,Urban,North
+Uttar Pradesh,31-12-2019,Monthly,13.03,11388167,41.8,Rural,North
+Uttar Pradesh,31-12-2019,Monthly,14.85,8246604,39.4,Urban,North
+Uttar Pradesh,31-01-2020,Monthly,12.15,11150708,40.67,Rural,North
+Uttar Pradesh,31-01-2020,Monthly,14.4,8074651,38.27,Urban,North
+Uttar Pradesh,29-02-2020,Monthly,9.84,11296059,40.2,Rural,North
+Uttar Pradesh,29-02-2020,Monthly,11.52,8179905,37.8,Urban,North
+Uttar Pradesh,31-03-2020,Monthly,16.78,10298067,39.56,Rural,North
+Uttar Pradesh,31-03-2020,Monthly,18.76,7457221,37.16,Urban,North
+Uttar Pradesh,30-04-2020,Monthly,41.12,5332951,30.25,Rural,North
+Uttar Pradesh,30-04-2020,Monthly,46.88,3861792,27.85,Urban,North
+Uttar Pradesh,31-05-2020,Monthly,35.88,6317833,32.4,Rural,North
+Uttar Pradesh,31-05-2020,Monthly,40.91,4574982,30.0,Urban,North
+Uttar Pradesh,30-06-2020,Monthly,19.15,9790278,38.88,Rural,North
+Uttar Pradesh,30-06-2020,Monthly,21.9,7089511,36.48,Urban,North
+Uttar Pradesh,31-07-2020,Monthly,14.09,10376955,38.56,Rural,North
+Uttar Pradesh,31-07-2020,Monthly,15.52,7514347,36.16,Urban,North
+Uttar Pradesh,31-08-2020,Monthly,15.85,10609246,40.56,Rural,North
+Uttar Pradesh,31-08-2020,Monthly,18.23,7682557,38.16,Urban,North
+Uttar Pradesh,30-09-2020,Monthly,13.97,10144615,37.91,Rural,North
+Uttar Pradesh,30-09-2020,Monthly,16.55,7346101,35.51,Urban,North
+Uttar Pradesh,31-10-2020,Monthly,13.85,10270192,38.05,Rural,North
+Uttar Pradesh,31-10-2020,Monthly,15.67,7437036,35.65,Urban,North
+Uttarakhand,31-01-2019,Monthly,8.62,745857,36.57,Rural,North
+Uttarakhand,31-01-2019,Monthly,9.83,540103,34.17,Urban,North
+Uttarakhand,28-02-2019,Monthly,7.98,790344,38.42,Rural,North
+Uttarakhand,28-02-2019,Monthly,9.37,572318,36.02,Urban,North
+Uttarakhand,31-03-2019,Monthly,7.5,773987,37.38,Rural,North
+Uttarakhand,31-03-2019,Monthly,8.03,560474,34.98,Urban,North
+Uttarakhand,30-04-2019,Monthly,9.4,772953,37.98,Rural,North
+Uttarakhand,30-04-2019,Monthly,9.74,559725,35.58,Urban,North
+Uttarakhand,31-05-2019,Monthly,7.72,757496,36.84,Rural,North
+Uttarakhand,31-05-2019,Monthly,8.8,548532,34.44,Urban,North
+Uttarakhand,30-06-2019,Monthly,7.59,768476,37.29,Rural,North
+Uttarakhand,30-06-2019,Monthly,9.15,556483,34.89,Urban,North
+Uttarakhand,31-07-2019,Monthly,9.34,740570,36.78,Rural,North
+Uttarakhand,31-07-2019,Monthly,11.1,536275,34.38,Urban,North
+Uttarakhand,31-08-2019,Monthly,5.16,799614,37.71,Rural,North
+Uttarakhand,31-08-2019,Monthly,6.44,579030,35.31,Urban,North
+Uttarakhand,30-09-2019,Monthly,8.59,768048,37.41,Rural,North
+Uttarakhand,30-09-2019,Monthly,8.82,556173,35.01,Urban,North
+Uttarakhand,31-10-2019,Monthly,6.52,766366,36.58,Rural,North
+Uttarakhand,31-10-2019,Monthly,7.64,554955,34.18,Urban,North
+Uttarakhand,30-11-2019,Monthly,8.68,730967,36.0,Rural,North
+Uttarakhand,30-11-2019,Monthly,10.27,529320,33.6,Urban,North
+Uttarakhand,31-12-2019,Monthly,8.72,754711,36.97,Rural,North
+Uttarakhand,31-12-2019,Monthly,9.63,546515,34.57,Urban,North
+Uttarakhand,31-01-2020,Monthly,7.59,753391,36.35,Rural,North
+Uttarakhand,31-01-2020,Monthly,8.29,545559,33.95,Urban,North
+Uttarakhand,29-02-2020,Monthly,7.28,771147,37.05,Rural,North
+Uttarakhand,29-02-2020,Monthly,8.09,558417,34.65,Urban,North
+Uttarakhand,31-03-2020,Monthly,11.55,695431,35.31,Rural,North
+Uttarakhand,31-03-2020,Monthly,12.66,503588,32.91,Urban,North
+Uttarakhand,30-04-2020,Monthly,29.13,400121,26.2,Rural,North
+Uttarakhand,30-04-2020,Monthly,33.94,289743,23.8,Urban,North
+Uttarakhand,31-05-2020,Monthly,26.3,483308,30.02,Rural,North
+Uttarakhand,31-05-2020,Monthly,29.85,349981,27.62,Urban,North
+Uttarakhand,30-06-2020,Monthly,14.8,674835,35.85,Rural,North
+Uttarakhand,30-06-2020,Monthly,17.34,488673,33.45,Urban,North
+Uttarakhand,31-07-2020,Monthly,9.44,748810,37.22,Rural,North
+Uttarakhand,31-07-2020,Monthly,11.52,542241,34.82,Urban,North
+Uttarakhand,31-08-2020,Monthly,9.02,717078,35.49,Rural,North
+Uttarakhand,31-08-2020,Monthly,10.47,519263,33.09,Urban,North
+Uttarakhand,30-09-2020,Monthly,9.94,749882,37.42,Rural,North
+Uttarakhand,30-09-2020,Monthly,12.01,543018,35.02,Urban,North
+Uttarakhand,31-10-2020,Monthly,10.25,700975,34.87,Rural,North
+Uttarakhand,31-10-2020,Monthly,11.37,507602,32.47,Urban,North
+West Bengal,31-01-2019,Monthly,8.84,7995688,47.24,Rural,East
+West Bengal,31-01-2019,Monthly,10.0,5789981,44.84,Urban,East
+West Bengal,28-02-2019,Monthly,8.45,7963114,46.7,Rural,East
+West Bengal,28-02-2019,Monthly,9.12,5766393,44.3,Urban,East
+West Bengal,31-03-2019,Monthly,7.71,7886145,46.15,Rural,East
+West Bengal,31-03-2019,Monthly,9.3,5710656,43.75,Urban,East
+West Bengal,30-04-2019,Monthly,10.22,8049758,48.16,Rural,East
+West Bengal,30-04-2019,Monthly,11.18,5829135,45.76,Urban,East
+West Bengal,31-05-2019,Monthly,7.53,8212587,47.98,Rural,East
+West Bengal,31-05-2019,Monthly,9.14,5947046,45.58,Urban,East
+West Bengal,30-06-2019,Monthly,7.41,8314143,48.12,Rural,East
+West Bengal,30-06-2019,Monthly,8.43,6020586,45.72,Urban,East
+West Bengal,31-07-2019,Monthly,7.09,8078469,46.98,Rural,East
+West Bengal,31-07-2019,Monthly,8.82,5849926,44.58,Urban,East
+West Bengal,31-08-2019,Monthly,6.64,8261426,47.64,Rural,East
+West Bengal,31-08-2019,Monthly,7.73,5982412,45.24,Urban,East
+West Bengal,30-09-2019,Monthly,8.28,8295889,48.43,Rural,East
+West Bengal,30-09-2019,Monthly,8.81,6007368,46.03,Urban,East
+West Bengal,31-10-2019,Monthly,6.96,8273538,47.64,Rural,East
+West Bengal,31-10-2019,Monthly,7.41,5991183,45.24,Urban,East
+West Bengal,30-11-2019,Monthly,9.36,8332636,49.37,Rural,East
+West Bengal,30-11-2019,Monthly,10.79,6033977,46.97,Urban,East
+West Bengal,31-12-2019,Monthly,7.7,8029910,47.02,Rural,East
+West Bengal,31-12-2019,Monthly,9.47,5814763,44.62,Urban,East
+West Bengal,31-01-2020,Monthly,8.19,8266971,48.35,Rural,East
+West Bengal,31-01-2020,Monthly,8.89,5986427,45.95,Urban,East
+West Bengal,29-02-2020,Monthly,9.25,7944239,47.21,Rural,East
+West Bengal,29-02-2020,Monthly,10.42,5752725,44.81,Urban,East
+West Bengal,31-03-2020,Monthly,12.22,7437195,45.88,Rural,East
+West Bengal,31-03-2020,Monthly,13.75,5385555,43.48,Urban,East
+West Bengal,30-04-2020,Monthly,30.16,4769578,37.94,Rural,East
+West Bengal,30-04-2020,Monthly,34.48,3453833,35.54,Urban,East
+West Bengal,31-05-2020,Monthly,24.43,5350892,38.86,Rural,East
+West Bengal,31-05-2020,Monthly,28.08,3874784,36.46,Urban,East
+West Bengal,30-06-2020,Monthly,15.26,7138477,45.72,Rural,East
+West Bengal,30-06-2020,Monthly,17.86,5169242,43.32,Urban,East
+West Bengal,31-07-2020,Monthly,10.33,7723574,46.41,Rural,East
+West Bengal,31-07-2020,Monthly,11.22,5592932,44.01,Urban,East
+West Bengal,31-08-2020,Monthly,8.58,8057078,47.38,Rural,East
+West Bengal,31-08-2020,Monthly,9.11,5834435,44.98,Urban,East
+West Bengal,30-09-2020,Monthly,9.79,7703946,46.22,Rural,East
+West Bengal,30-09-2020,Monthly,11.77,5578720,43.82,Urban,East
+West Bengal,31-10-2020,Monthly,10.92,7495497,45.35,Rural,East
+West Bengal,31-10-2020,Monthly,12.21,5427773,42.95,Urban,East
