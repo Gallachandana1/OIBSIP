@@ -1,0 +1,642 @@
+CustomerID,Recency,Frequency,Monetary,Avg_Order_Value,Cluster,Segment
+CUST-1000,273,1,99.25,99.25,2,Hibernating / Churned
+CUST-1001,20,5,961.4,192.28,3,At-Risk High Spenders
+CUST-1002,227,1,135.38,135.38,2,Hibernating / Churned
+CUST-1004,49,10,1360.67,136.07,3,At-Risk High Spenders
+CUST-1005,32,6,390.26,65.04,1,Promising Recent Shoppers
+CUST-1006,258,3,323.38,107.79,2,Hibernating / Churned
+CUST-1007,38,19,3366.7000000000003,177.19,3,At-Risk High Spenders
+CUST-1008,68,5,2045.37,409.07,3,At-Risk High Spenders
+CUST-1009,155,2,99.85,49.92,2,Hibernating / Churned
+CUST-1010,152,4,664.36,166.09,1,Promising Recent Shoppers
+CUST-1011,8,2,122.6,61.3,1,Promising Recent Shoppers
+CUST-1012,60,2,101.38000000000001,50.69,2,Hibernating / Churned
+CUST-1013,3,11,1524.98,138.63,3,At-Risk High Spenders
+CUST-1014,10,35,7149.13,204.26,0,Champions & VIP Loyalists
+CUST-1016,134,2,68.12,34.06,2,Hibernating / Churned
+CUST-1017,66,9,1988.41,220.93,3,At-Risk High Spenders
+CUST-1018,18,4,932.05,233.01,3,At-Risk High Spenders
+CUST-1019,27,3,340.32,113.44,1,Promising Recent Shoppers
+CUST-1020,58,2,208.10000000000002,104.05,1,Promising Recent Shoppers
+CUST-1023,66,1,54.1,54.1,2,Hibernating / Churned
+CUST-1025,2,84,12729.35,151.54,0,Champions & VIP Loyalists
+CUST-1026,56,3,447.20000000000005,149.07,1,Promising Recent Shoppers
+CUST-1027,32,7,1060.32,151.47,3,At-Risk High Spenders
+CUST-1028,3,6,909.3899999999999,151.56,3,At-Risk High Spenders
+CUST-1029,7,9,2022.95,224.77,3,At-Risk High Spenders
+CUST-1030,15,13,3183.89,244.91,3,At-Risk High Spenders
+CUST-1031,163,11,1673.13,152.1,3,At-Risk High Spenders
+CUST-1032,55,3,1295.0,431.67,1,Promising Recent Shoppers
+CUST-1033,63,2,208.52999999999997,104.26,2,Hibernating / Churned
+CUST-1034,2,20,3838.82,191.94,0,Champions & VIP Loyalists
+CUST-1035,279,2,274.34000000000003,137.17,2,Hibernating / Churned
+CUST-1036,27,20,3949.3,197.46,3,At-Risk High Spenders
+CUST-1037,48,11,2170.77,197.34,3,At-Risk High Spenders
+CUST-1038,30,2,211.58999999999997,105.79,1,Promising Recent Shoppers
+CUST-1039,11,23,2766.27,120.27,0,Champions & VIP Loyalists
+CUST-1042,15,7,994.51,142.07,3,At-Risk High Spenders
+CUST-1043,2,24,4306.16,179.42,0,Champions & VIP Loyalists
+CUST-1044,203,1,201.99,201.99,2,Hibernating / Churned
+CUST-1045,216,1,54.11,54.11,2,Hibernating / Churned
+CUST-1046,3,6,1035.24,172.54,3,At-Risk High Spenders
+CUST-1048,59,4,260.18,65.04,1,Promising Recent Shoppers
+CUST-1049,14,3,193.51,64.5,1,Promising Recent Shoppers
+CUST-1050,50,4,467.55999999999995,116.89,1,Promising Recent Shoppers
+CUST-1051,62,1,151.52,151.52,2,Hibernating / Churned
+CUST-1054,44,5,892.98,178.6,1,Promising Recent Shoppers
+CUST-1056,1,5,433.41,86.68,3,At-Risk High Spenders
+CUST-1057,81,1,211.5,211.5,2,Hibernating / Churned
+CUST-1060,363,1,590.72,590.72,2,Hibernating / Churned
+CUST-1061,23,16,2672.7599999999998,167.05,3,At-Risk High Spenders
+CUST-1062,3,19,1902.17,100.11,0,Champions & VIP Loyalists
+CUST-1063,231,1,267.21,267.21,2,Hibernating / Churned
+CUST-1064,5,2,201.51,100.76,1,Promising Recent Shoppers
+CUST-1065,154,2,165.32000000000002,82.66,2,Hibernating / Churned
+CUST-1066,126,1,101.91,101.91,2,Hibernating / Churned
+CUST-1069,32,8,1062.6,132.82,3,At-Risk High Spenders
+CUST-1070,69,10,1489.54,148.95,3,At-Risk High Spenders
+CUST-1071,113,1,187.9,187.9,2,Hibernating / Churned
+CUST-1072,125,5,728.39,145.68,1,Promising Recent Shoppers
+CUST-1073,98,4,476.19,119.05,1,Promising Recent Shoppers
+CUST-1074,2,10,1846.94,184.69,0,Champions & VIP Loyalists
+CUST-1075,208,2,145.68,72.84,2,Hibernating / Churned
+CUST-1076,214,4,591.28,147.82,1,Promising Recent Shoppers
+CUST-1078,41,6,637.02,106.17,1,Promising Recent Shoppers
+CUST-1080,16,14,3096.3,221.16,3,At-Risk High Spenders
+CUST-1081,5,6,1272.4099999999999,212.07,3,At-Risk High Spenders
+CUST-1082,125,5,750.15,150.03,1,Promising Recent Shoppers
+CUST-1084,3,48,9592.55,199.84,0,Champions & VIP Loyalists
+CUST-1085,125,1,20.13,20.13,2,Hibernating / Churned
+CUST-1088,297,1,73.39,73.39,2,Hibernating / Churned
+CUST-1089,18,16,3092.5,193.28,3,At-Risk High Spenders
+CUST-1091,1,5,615.62,123.12,3,At-Risk High Spenders
+CUST-1092,202,4,348.21000000000004,87.05,1,Promising Recent Shoppers
+CUST-1093,145,3,428.6,142.87,1,Promising Recent Shoppers
+CUST-1095,4,8,1516.3,189.54,3,At-Risk High Spenders
+CUST-1096,65,3,514.35,171.45,1,Promising Recent Shoppers
+CUST-1097,68,4,385.98,96.5,1,Promising Recent Shoppers
+CUST-1098,95,4,1711.0700000000002,427.77,1,Promising Recent Shoppers
+CUST-1099,62,9,1999.48,222.16,3,At-Risk High Spenders
+CUST-1100,24,6,815.91,135.98,3,At-Risk High Spenders
+CUST-1101,74,2,291.94,145.97,1,Promising Recent Shoppers
+CUST-1103,106,3,307.66,102.55,1,Promising Recent Shoppers
+CUST-1104,13,48,7404.28,154.26,0,Champions & VIP Loyalists
+CUST-1108,2,25,4307.51,172.3,0,Champions & VIP Loyalists
+CUST-1109,58,2,516.22,258.11,1,Promising Recent Shoppers
+CUST-1110,59,8,1090.07,136.26,3,At-Risk High Spenders
+CUST-1111,1,19,4108.85,216.26,0,Champions & VIP Loyalists
+CUST-1112,112,5,774.53,154.91,1,Promising Recent Shoppers
+CUST-1113,175,3,735.98,245.33,1,Promising Recent Shoppers
+CUST-1114,15,23,3510.23,152.62,0,Champions & VIP Loyalists
+CUST-1115,26,10,914.8000000000001,91.48,3,At-Risk High Spenders
+CUST-1117,91,11,1740.03,158.18,3,At-Risk High Spenders
+CUST-1118,14,7,1760.9699999999998,251.57,3,At-Risk High Spenders
+CUST-1119,221,2,99.02000000000001,49.51,2,Hibernating / Churned
+CUST-1121,44,8,696.99,87.12,3,At-Risk High Spenders
+CUST-1122,4,9,1037.35,115.26,3,At-Risk High Spenders
+CUST-1123,79,4,409.14,102.28,1,Promising Recent Shoppers
+CUST-1124,34,5,547.26,109.45,1,Promising Recent Shoppers
+CUST-1125,41,4,590.98,147.74,1,Promising Recent Shoppers
+CUST-1127,49,4,214.48999999999998,53.62,1,Promising Recent Shoppers
+CUST-1128,3,3,447.76,149.25,3,At-Risk High Spenders
+CUST-1129,142,3,427.3,142.43,1,Promising Recent Shoppers
+CUST-1130,50,4,212.47,53.12,1,Promising Recent Shoppers
+CUST-1131,162,3,279.17,93.06,2,Hibernating / Churned
+CUST-1132,230,1,171.88,171.88,2,Hibernating / Churned
+CUST-1133,3,62,8863.22,142.96,0,Champions & VIP Loyalists
+CUST-1135,269,1,101.53,101.53,2,Hibernating / Churned
+CUST-1136,61,7,1280.22,182.89,3,At-Risk High Spenders
+CUST-1138,40,18,2940.52,163.36,3,At-Risk High Spenders
+CUST-1140,52,2,259.85,129.93,1,Promising Recent Shoppers
+CUST-1142,3,9,1348.58,149.84,3,At-Risk High Spenders
+CUST-1143,37,13,2986.29,229.71,3,At-Risk High Spenders
+CUST-1144,84,13,1794.84,138.06,3,At-Risk High Spenders
+CUST-1145,162,2,224.91,112.46,2,Hibernating / Churned
+CUST-1146,49,12,1493.95,124.5,3,At-Risk High Spenders
+CUST-1147,77,2,199.92000000000002,99.96,2,Hibernating / Churned
+CUST-1148,72,2,220.99,110.5,2,Hibernating / Churned
+CUST-1149,44,12,1829.16,152.43,3,At-Risk High Spenders
+CUST-1151,15,13,2170.2,166.94,3,At-Risk High Spenders
+CUST-1153,62,11,1369.52,124.5,3,At-Risk High Spenders
+CUST-1154,187,1,191.7,191.7,2,Hibernating / Churned
+CUST-1155,23,3,151.76999999999998,50.59,1,Promising Recent Shoppers
+CUST-1156,2,22,2336.46,106.2,0,Champions & VIP Loyalists
+CUST-1157,5,81,13461.15,166.19,0,Champions & VIP Loyalists
+CUST-1159,38,21,5096.2,242.68,3,At-Risk High Spenders
+CUST-1160,180,3,627.5,209.17,1,Promising Recent Shoppers
+CUST-1161,23,27,4805.78,177.99,0,Champions & VIP Loyalists
+CUST-1162,42,3,801.81,267.27,1,Promising Recent Shoppers
+CUST-1164,24,4,820.72,205.18,1,Promising Recent Shoppers
+CUST-1165,75,3,167.7,55.9,2,Hibernating / Churned
+CUST-1166,66,5,381.40999999999997,76.28,1,Promising Recent Shoppers
+CUST-1167,132,5,591.23,118.25,1,Promising Recent Shoppers
+CUST-1169,47,6,1419.49,236.58,3,At-Risk High Spenders
+CUST-1170,80,9,1172.71,130.3,3,At-Risk High Spenders
+CUST-1171,58,11,2009.24,182.66,3,At-Risk High Spenders
+CUST-1172,275,3,521.64,173.88,1,Promising Recent Shoppers
+CUST-1173,45,6,1727.6200000000001,287.94,3,At-Risk High Spenders
+CUST-1175,26,1,244.59,244.59,1,Promising Recent Shoppers
+CUST-1176,24,14,1934.6299999999999,138.19,3,At-Risk High Spenders
+CUST-1177,3,16,3226.95,201.68,0,Champions & VIP Loyalists
+CUST-1178,16,16,2227.21,139.2,3,At-Risk High Spenders
+CUST-1179,104,7,833.08,119.01,1,Promising Recent Shoppers
+CUST-1180,6,17,3061.34,180.08,0,Champions & VIP Loyalists
+CUST-1181,3,2,621.38,310.69,3,At-Risk High Spenders
+CUST-1184,234,1,304.89,304.89,2,Hibernating / Churned
+CUST-1187,14,21,4788.0,228.0,0,Champions & VIP Loyalists
+CUST-1188,39,7,1182.18,168.88,3,At-Risk High Spenders
+CUST-1189,8,26,4919.46,189.21,0,Champions & VIP Loyalists
+CUST-1190,17,4,414.88,103.72,1,Promising Recent Shoppers
+CUST-1191,143,2,270.62,135.31,2,Hibernating / Churned
+CUST-1193,1,5,657.56,131.51,3,At-Risk High Spenders
+CUST-1194,183,4,388.36,97.09,1,Promising Recent Shoppers
+CUST-1195,7,11,1479.05,134.46,3,At-Risk High Spenders
+CUST-1197,53,5,879.19,175.84,1,Promising Recent Shoppers
+CUST-1199,35,1,132.26,132.26,2,Hibernating / Churned
+CUST-1200,42,3,381.02,127.01,1,Promising Recent Shoppers
+CUST-1201,43,1,217.78,217.78,2,Hibernating / Churned
+CUST-1202,77,5,435.58000000000004,87.12,1,Promising Recent Shoppers
+CUST-1204,33,4,506.15,126.54,1,Promising Recent Shoppers
+CUST-1205,71,4,245.32999999999998,61.33,1,Promising Recent Shoppers
+CUST-1206,112,3,235.45000000000002,78.48,2,Hibernating / Churned
+CUST-1207,132,6,196.44,32.74,1,Promising Recent Shoppers
+CUST-1208,303,2,401.17,200.58,2,Hibernating / Churned
+CUST-1209,249,1,270.1,270.1,2,Hibernating / Churned
+CUST-1210,1,53,10926.8,206.17,0,Champions & VIP Loyalists
+CUST-1211,2,12,1616.8400000000001,134.74,0,Champions & VIP Loyalists
+CUST-1212,98,7,1045.14,149.31,1,Promising Recent Shoppers
+CUST-1213,83,2,660.44,330.22,1,Promising Recent Shoppers
+CUST-1215,7,8,938.13,117.27,3,At-Risk High Spenders
+CUST-1216,6,4,887.27,221.82,3,At-Risk High Spenders
+CUST-1217,121,4,357.87,89.47,1,Promising Recent Shoppers
+CUST-1218,21,7,1366.72,195.25,3,At-Risk High Spenders
+CUST-1219,111,7,1010.8299999999999,144.4,1,Promising Recent Shoppers
+CUST-1220,100,1,90.36,90.36,2,Hibernating / Churned
+CUST-1221,95,5,600.25,120.05,1,Promising Recent Shoppers
+CUST-1222,14,10,1161.8700000000001,116.19,3,At-Risk High Spenders
+CUST-1224,6,18,2375.92,132.0,0,Champions & VIP Loyalists
+CUST-1225,44,29,4162.76,143.54,0,Champions & VIP Loyalists
+CUST-1226,98,1,62.73,62.73,2,Hibernating / Churned
+CUST-1227,208,2,394.1,197.05,2,Hibernating / Churned
+CUST-1228,178,2,151.76999999999998,75.88,2,Hibernating / Churned
+CUST-1229,8,7,1016.07,145.15,3,At-Risk High Spenders
+CUST-1230,110,3,481.09000000000003,160.36,1,Promising Recent Shoppers
+CUST-1231,111,1,237.81,237.81,2,Hibernating / Churned
+CUST-1232,101,3,864.69,288.23,1,Promising Recent Shoppers
+CUST-1233,35,5,549.98,110.0,1,Promising Recent Shoppers
+CUST-1235,25,28,4296.68,153.45,0,Champions & VIP Loyalists
+CUST-1236,1,10,2494.07,249.41,0,Champions & VIP Loyalists
+CUST-1238,64,4,420.46,105.12,1,Promising Recent Shoppers
+CUST-1239,145,5,541.4499999999999,108.29,1,Promising Recent Shoppers
+CUST-1240,2,5,338.33,67.67,3,At-Risk High Spenders
+CUST-1241,71,2,143.19,71.6,2,Hibernating / Churned
+CUST-1242,39,5,1470.93,294.19,3,At-Risk High Spenders
+CUST-1243,19,1,194.0,194.0,1,Promising Recent Shoppers
+CUST-1244,23,2,136.38,68.19,1,Promising Recent Shoppers
+CUST-1246,43,1,127.71,127.71,2,Hibernating / Churned
+CUST-1247,46,11,983.87,89.44,3,At-Risk High Spenders
+CUST-1248,45,21,3493.76,166.37,3,At-Risk High Spenders
+CUST-1249,137,1,212.66,212.66,2,Hibernating / Churned
+CUST-1251,57,7,391.33,55.9,1,Promising Recent Shoppers
+CUST-1253,1,6,965.16,160.86,3,At-Risk High Spenders
+CUST-1255,307,2,165.01,82.5,2,Hibernating / Churned
+CUST-1256,3,15,2502.67,166.84,0,Champions & VIP Loyalists
+CUST-1257,301,3,706.78,235.59,1,Promising Recent Shoppers
+CUST-1258,30,8,1754.76,219.34,3,At-Risk High Spenders
+CUST-1259,13,10,1377.1299999999999,137.71,3,At-Risk High Spenders
+CUST-1260,36,16,2932.51,183.28,3,At-Risk High Spenders
+CUST-1261,17,12,2339.97,195.0,3,At-Risk High Spenders
+CUST-1262,94,10,1962.49,196.25,3,At-Risk High Spenders
+CUST-1264,170,5,737.5,147.5,1,Promising Recent Shoppers
+CUST-1265,4,9,1822.5,202.5,3,At-Risk High Spenders
+CUST-1266,172,3,179.77,59.92,2,Hibernating / Churned
+CUST-1267,321,1,85.99,85.99,2,Hibernating / Churned
+CUST-1268,295,1,74.08,74.08,2,Hibernating / Churned
+CUST-1269,102,3,507.95,169.32,1,Promising Recent Shoppers
+CUST-1270,29,2,351.0,175.5,1,Promising Recent Shoppers
+CUST-1271,22,6,1220.34,203.39,3,At-Risk High Spenders
+CUST-1272,2,19,3477.94,183.05,0,Champions & VIP Loyalists
+CUST-1273,70,10,2045.83,204.58,3,At-Risk High Spenders
+CUST-1274,39,7,871.1,124.44,3,At-Risk High Spenders
+CUST-1275,22,9,1601.8400000000001,177.98,3,At-Risk High Spenders
+CUST-1277,54,10,1426.5,142.65,3,At-Risk High Spenders
+CUST-1280,37,5,720.64,144.13,1,Promising Recent Shoppers
+CUST-1282,46,5,1418.45,283.69,3,At-Risk High Spenders
+CUST-1285,19,1,60.41,60.41,2,Hibernating / Churned
+CUST-1286,282,1,88.39,88.39,2,Hibernating / Churned
+CUST-1287,84,5,432.59,86.52,1,Promising Recent Shoppers
+CUST-1288,358,1,88.85,88.85,2,Hibernating / Churned
+CUST-1289,13,17,2736.86,160.99,3,At-Risk High Spenders
+CUST-1290,59,4,961.52,240.38,1,Promising Recent Shoppers
+CUST-1291,34,10,1254.43,125.44,3,At-Risk High Spenders
+CUST-1292,23,9,1547.05,171.89,3,At-Risk High Spenders
+CUST-1293,4,151,27702.0,183.46,0,Champions & VIP Loyalists
+CUST-1294,31,7,1682.09,240.3,3,At-Risk High Spenders
+CUST-1295,343,1,130.97,130.97,2,Hibernating / Churned
+CUST-1296,4,1,74.14,74.14,1,Promising Recent Shoppers
+CUST-1297,110,4,569.32,142.33,1,Promising Recent Shoppers
+CUST-1299,127,2,90.88,45.44,2,Hibernating / Churned
+CUST-1300,128,2,217.33999999999997,108.67,2,Hibernating / Churned
+CUST-1301,185,3,421.67,140.56,1,Promising Recent Shoppers
+CUST-1303,66,4,688.12,172.03,1,Promising Recent Shoppers
+CUST-1305,64,3,517.24,172.41,1,Promising Recent Shoppers
+CUST-1306,45,15,2325.96,155.06,3,At-Risk High Spenders
+CUST-1307,233,3,178.23000000000002,59.41,2,Hibernating / Churned
+CUST-1308,8,5,1093.13,218.63,3,At-Risk High Spenders
+CUST-1310,36,6,883.99,147.33,3,At-Risk High Spenders
+CUST-1311,45,7,915.01,130.72,3,At-Risk High Spenders
+CUST-1312,44,12,1963.3999999999999,163.62,3,At-Risk High Spenders
+CUST-1313,240,2,240.72,120.36,2,Hibernating / Churned
+CUST-1314,318,2,520.05,260.02,2,Hibernating / Churned
+CUST-1315,47,1,18.75,18.75,2,Hibernating / Churned
+CUST-1316,171,4,487.65000000000003,121.91,1,Promising Recent Shoppers
+CUST-1317,168,2,144.56,72.28,2,Hibernating / Churned
+CUST-1318,141,8,992.97,124.12,1,Promising Recent Shoppers
+CUST-1319,6,186,30488.24,163.92,0,Champions & VIP Loyalists
+CUST-1320,116,1,126.31,126.31,2,Hibernating / Churned
+CUST-1322,34,11,2050.43,186.4,3,At-Risk High Spenders
+CUST-1323,200,4,209.53,52.38,2,Hibernating / Churned
+CUST-1324,8,12,1759.84,146.65,3,At-Risk High Spenders
+CUST-1325,38,4,315.85,78.96,1,Promising Recent Shoppers
+CUST-1326,34,11,1380.16,125.47,3,At-Risk High Spenders
+CUST-1327,3,15,1834.43,122.3,0,Champions & VIP Loyalists
+CUST-1328,177,5,671.96,134.39,1,Promising Recent Shoppers
+CUST-1331,20,35,5515.18,157.58,0,Champions & VIP Loyalists
+CUST-1332,9,3,312.45,104.15,1,Promising Recent Shoppers
+CUST-1334,1,11,1469.94,133.63,0,Champions & VIP Loyalists
+CUST-1335,108,2,602.78,301.39,1,Promising Recent Shoppers
+CUST-1336,65,6,639.97,106.66,1,Promising Recent Shoppers
+CUST-1337,67,9,1286.6999999999998,142.97,3,At-Risk High Spenders
+CUST-1338,86,2,108.12,54.06,2,Hibernating / Churned
+CUST-1339,151,1,51.36,51.36,2,Hibernating / Churned
+CUST-1340,49,18,3015.44,167.52,3,At-Risk High Spenders
+CUST-1341,318,1,79.69,79.69,2,Hibernating / Churned
+CUST-1342,255,1,39.84,39.84,2,Hibernating / Churned
+CUST-1343,39,12,1380.6,115.05,3,At-Risk High Spenders
+CUST-1344,2,27,4731.63,175.25,0,Champions & VIP Loyalists
+CUST-1345,185,2,923.55,461.78,1,Promising Recent Shoppers
+CUST-1346,2,18,2610.61,145.03,0,Champions & VIP Loyalists
+CUST-1347,13,5,1338.99,267.8,3,At-Risk High Spenders
+CUST-1348,23,5,564.33,112.87,1,Promising Recent Shoppers
+CUST-1349,119,2,1165.9,582.95,1,Promising Recent Shoppers
+CUST-1351,140,4,638.17,159.54,1,Promising Recent Shoppers
+CUST-1352,29,6,1725.28,287.55,3,At-Risk High Spenders
+CUST-1353,41,5,746.91,149.38,1,Promising Recent Shoppers
+CUST-1355,3,15,2222.8199999999997,148.19,0,Champions & VIP Loyalists
+CUST-1357,18,2,242.26999999999998,121.14,1,Promising Recent Shoppers
+CUST-1358,247,3,725.5600000000001,241.85,1,Promising Recent Shoppers
+CUST-1359,165,2,361.65,180.82,2,Hibernating / Churned
+CUST-1360,35,10,1447.0600000000002,144.71,3,At-Risk High Spenders
+CUST-1361,36,2,114.55,57.28,2,Hibernating / Churned
+CUST-1362,3,10,1357.7900000000002,135.78,3,At-Risk High Spenders
+CUST-1364,10,73,11514.66,157.74,0,Champions & VIP Loyalists
+CUST-1365,26,30,3617.67,120.59,0,Champions & VIP Loyalists
+CUST-1366,4,36,5142.82,142.86,0,Champions & VIP Loyalists
+CUST-1368,35,26,5521.9400000000005,212.38,0,Champions & VIP Loyalists
+CUST-1369,99,7,2013.41,287.63,3,At-Risk High Spenders
+CUST-1370,111,5,465.72999999999996,93.15,1,Promising Recent Shoppers
+CUST-1371,351,1,111.97,111.97,2,Hibernating / Churned
+CUST-1372,1,21,2709.17,129.01,0,Champions & VIP Loyalists
+CUST-1373,357,1,15.11,15.11,2,Hibernating / Churned
+CUST-1374,6,10,1091.3,109.13,3,At-Risk High Spenders
+CUST-1375,93,1,97.22,97.22,2,Hibernating / Churned
+CUST-1376,4,5,850.75,170.15,3,At-Risk High Spenders
+CUST-1377,24,2,314.44,157.22,1,Promising Recent Shoppers
+CUST-1378,90,6,612.28,102.05,1,Promising Recent Shoppers
+CUST-1380,25,14,1903.97,136.0,3,At-Risk High Spenders
+CUST-1381,23,1,1332.4,1332.4,1,Promising Recent Shoppers
+CUST-1382,3,12,1499.09,124.92,3,At-Risk High Spenders
+CUST-1383,27,16,2098.83,131.18,3,At-Risk High Spenders
+CUST-1384,160,9,1344.9699999999998,149.44,1,Promising Recent Shoppers
+CUST-1386,5,1,212.16,212.16,1,Promising Recent Shoppers
+CUST-1387,27,5,265.32,53.06,1,Promising Recent Shoppers
+CUST-1389,53,15,3044.61,202.97,3,At-Risk High Spenders
+CUST-1391,5,8,1012.8199999999999,126.6,3,At-Risk High Spenders
+CUST-1392,8,7,1002.72,143.25,3,At-Risk High Spenders
+CUST-1393,164,4,504.34000000000003,126.08,1,Promising Recent Shoppers
+CUST-1394,26,6,1138.99,189.83,3,At-Risk High Spenders
+CUST-1395,11,14,3016.48,215.46,3,At-Risk High Spenders
+CUST-1396,38,8,1170.66,146.33,3,At-Risk High Spenders
+CUST-1397,30,8,1134.79,141.85,3,At-Risk High Spenders
+CUST-1398,27,9,725.02,80.56,3,At-Risk High Spenders
+CUST-1400,13,2,920.4000000000001,460.2,1,Promising Recent Shoppers
+CUST-1403,9,3,412.07,137.36,1,Promising Recent Shoppers
+CUST-1404,26,10,2413.86,241.39,3,At-Risk High Spenders
+CUST-1406,91,4,920.14,230.04,1,Promising Recent Shoppers
+CUST-1407,5,8,1765.01,220.63,3,At-Risk High Spenders
+CUST-1409,32,8,1236.06,154.51,3,At-Risk High Spenders
+CUST-1410,6,12,1064.81,88.73,3,At-Risk High Spenders
+CUST-1411,2,7,1541.56,220.22,3,At-Risk High Spenders
+CUST-1413,58,3,558.55,186.18,1,Promising Recent Shoppers
+CUST-1414,9,2,123.88,61.94,1,Promising Recent Shoppers
+CUST-1415,118,1,1008.2,1008.2,1,Promising Recent Shoppers
+CUST-1417,22,19,1815.28,95.54,3,At-Risk High Spenders
+CUST-1418,11,23,4833.5199999999995,210.15,0,Champions & VIP Loyalists
+CUST-1422,18,4,286.31,71.58,1,Promising Recent Shoppers
+CUST-1423,52,9,1376.33,152.93,3,At-Risk High Spenders
+CUST-1424,68,4,1817.4099999999999,454.35,1,Promising Recent Shoppers
+CUST-1425,119,3,371.95,123.98,1,Promising Recent Shoppers
+CUST-1427,159,2,276.33000000000004,138.17,2,Hibernating / Churned
+CUST-1428,1,31,5393.32,173.98,0,Champions & VIP Loyalists
+CUST-1430,148,3,484.26,161.42,1,Promising Recent Shoppers
+CUST-1432,77,5,437.48,87.5,1,Promising Recent Shoppers
+CUST-1433,13,9,1342.2,149.13,3,At-Risk High Spenders
+CUST-1434,35,10,2065.85,206.58,3,At-Risk High Spenders
+CUST-1435,20,19,4123.92,217.05,0,Champions & VIP Loyalists
+CUST-1436,42,1,260.34,260.34,1,Promising Recent Shoppers
+CUST-1437,30,3,407.09000000000003,135.7,1,Promising Recent Shoppers
+CUST-1438,246,4,401.09000000000003,100.27,1,Promising Recent Shoppers
+CUST-1439,39,7,927.54,132.51,3,At-Risk High Spenders
+CUST-1441,37,5,686.33,137.27,1,Promising Recent Shoppers
+CUST-1442,14,20,4088.05,204.4,0,Champions & VIP Loyalists
+CUST-1444,15,2,118.28,59.14,1,Promising Recent Shoppers
+CUST-1445,244,1,157.02,157.02,2,Hibernating / Churned
+CUST-1447,23,18,2207.63,122.65,3,At-Risk High Spenders
+CUST-1449,1,45,8533.53,189.63,0,Champions & VIP Loyalists
+CUST-1450,66,7,708.5,101.21,1,Promising Recent Shoppers
+CUST-1451,110,3,405.07,135.02,1,Promising Recent Shoppers
+CUST-1452,7,71,12113.32,170.61,0,Champions & VIP Loyalists
+CUST-1454,136,1,43.49,43.49,2,Hibernating / Churned
+CUST-1456,7,17,3120.81,183.58,0,Champions & VIP Loyalists
+CUST-1457,8,2,539.19,269.6,1,Promising Recent Shoppers
+CUST-1458,39,8,1060.8,132.6,3,At-Risk High Spenders
+CUST-1459,38,13,1925.1399999999999,148.09,3,At-Risk High Spenders
+CUST-1460,78,3,791.96,263.99,1,Promising Recent Shoppers
+CUST-1461,321,1,92.95,92.95,2,Hibernating / Churned
+CUST-1462,346,1,153.72,153.72,2,Hibernating / Churned
+CUST-1463,336,1,306.9,306.9,2,Hibernating / Churned
+CUST-1464,29,5,622.59,124.52,1,Promising Recent Shoppers
+CUST-1465,67,4,1159.3500000000001,289.84,1,Promising Recent Shoppers
+CUST-1467,6,29,5607.15,193.35,0,Champions & VIP Loyalists
+CUST-1468,130,2,253.26,126.63,2,Hibernating / Churned
+CUST-1469,33,4,722.04,180.51,1,Promising Recent Shoppers
+CUST-1470,2,129,19841.93,153.81,0,Champions & VIP Loyalists
+CUST-1471,131,1,188.1,188.1,2,Hibernating / Churned
+CUST-1473,6,41,5715.97,139.41,0,Champions & VIP Loyalists
+CUST-1474,11,1,349.74,349.74,1,Promising Recent Shoppers
+CUST-1475,41,5,1408.8000000000002,281.76,3,At-Risk High Spenders
+CUST-1477,4,5,319.65,63.93,3,At-Risk High Spenders
+CUST-1478,244,1,88.96,88.96,2,Hibernating / Churned
+CUST-1479,78,1,427.77,427.77,1,Promising Recent Shoppers
+CUST-1480,120,2,244.10000000000002,122.05,2,Hibernating / Churned
+CUST-1482,22,3,410.34,136.78,1,Promising Recent Shoppers
+CUST-1483,4,24,4108.39,171.18,0,Champions & VIP Loyalists
+CUST-1484,83,7,579.09,82.73,1,Promising Recent Shoppers
+CUST-1485,14,21,3108.61,148.03,0,Champions & VIP Loyalists
+CUST-1487,315,1,114.23,114.23,2,Hibernating / Churned
+CUST-1488,223,3,335.93,111.98,2,Hibernating / Churned
+CUST-1489,86,1,51.13,51.13,2,Hibernating / Churned
+CUST-1490,34,13,3043.21,234.09,3,At-Risk High Spenders
+CUST-1492,325,2,680.92,340.46,1,Promising Recent Shoppers
+CUST-1493,75,3,303.51,101.17,1,Promising Recent Shoppers
+CUST-1494,16,24,3486.72,145.28,0,Champions & VIP Loyalists
+CUST-1496,64,9,1272.06,141.34,3,At-Risk High Spenders
+CUST-1497,162,1,107.8,107.8,2,Hibernating / Churned
+CUST-1498,32,5,472.93,94.59,1,Promising Recent Shoppers
+CUST-1500,166,2,159.08,79.54,2,Hibernating / Churned
+CUST-1501,77,1,88.32,88.32,2,Hibernating / Churned
+CUST-1502,183,6,743.8499999999999,123.97,1,Promising Recent Shoppers
+CUST-1503,57,14,2116.4,151.17,3,At-Risk High Spenders
+CUST-1504,18,33,4928.22,149.34,0,Champions & VIP Loyalists
+CUST-1505,117,4,1560.41,390.1,1,Promising Recent Shoppers
+CUST-1507,66,2,180.09,90.04,2,Hibernating / Churned
+CUST-1508,343,1,203.14,203.14,2,Hibernating / Churned
+CUST-1509,27,8,1652.0,206.5,3,At-Risk High Spenders
+CUST-1510,138,9,982.75,109.19,1,Promising Recent Shoppers
+CUST-1511,9,5,1045.69,209.14,3,At-Risk High Spenders
+CUST-1512,17,3,290.64,96.88,1,Promising Recent Shoppers
+CUST-1514,15,5,538.2,107.64,3,At-Risk High Spenders
+CUST-1515,37,3,558.76,186.25,1,Promising Recent Shoppers
+CUST-1516,90,7,985.47,140.78,1,Promising Recent Shoppers
+CUST-1518,289,2,103.83000000000001,51.92,2,Hibernating / Churned
+CUST-1519,336,1,103.92,103.92,2,Hibernating / Churned
+CUST-1520,12,7,776.49,110.93,3,At-Risk High Spenders
+CUST-1521,176,3,377.18,125.73,1,Promising Recent Shoppers
+CUST-1522,32,3,454.41999999999996,151.47,1,Promising Recent Shoppers
+CUST-1523,6,15,2341.27,156.08,0,Champions & VIP Loyalists
+CUST-1524,133,4,663.33,165.83,1,Promising Recent Shoppers
+CUST-1525,47,12,1589.31,132.44,3,At-Risk High Spenders
+CUST-1526,84,3,472.5,157.5,1,Promising Recent Shoppers
+CUST-1527,103,1,393.78,393.78,2,Hibernating / Churned
+CUST-1528,248,1,40.01,40.01,2,Hibernating / Churned
+CUST-1529,50,2,237.18,118.59,1,Promising Recent Shoppers
+CUST-1530,10,21,3509.85,167.14,0,Champions & VIP Loyalists
+CUST-1531,95,3,410.01,136.67,1,Promising Recent Shoppers
+CUST-1532,15,39,5107.5,130.96,0,Champions & VIP Loyalists
+CUST-1534,49,5,704.32,140.86,1,Promising Recent Shoppers
+CUST-1535,47,3,220.51,73.5,1,Promising Recent Shoppers
+CUST-1538,60,7,1532.3200000000002,218.9,3,At-Risk High Spenders
+CUST-1539,51,10,2599.95,260.0,3,At-Risk High Spenders
+CUST-1540,175,1,262.65,262.65,2,Hibernating / Churned
+CUST-1542,230,2,174.41,87.2,2,Hibernating / Churned
+CUST-1543,148,2,333.45,166.72,2,Hibernating / Churned
+CUST-1544,43,3,358.54999999999995,119.52,1,Promising Recent Shoppers
+CUST-1546,6,16,2300.22,143.76,0,Champions & VIP Loyalists
+CUST-1548,128,3,544.75,181.58,1,Promising Recent Shoppers
+CUST-1549,51,5,842.78,168.56,1,Promising Recent Shoppers
+CUST-1551,326,1,108.8,108.8,2,Hibernating / Churned
+CUST-1552,14,4,604.19,151.05,1,Promising Recent Shoppers
+CUST-1553,249,1,398.37,398.37,2,Hibernating / Churned
+CUST-1555,16,36,6174.55,171.52,0,Champions & VIP Loyalists
+CUST-1559,20,3,407.78,135.93,1,Promising Recent Shoppers
+CUST-1560,54,13,1447.48,111.34,3,At-Risk High Spenders
+CUST-1561,5,14,2720.14,194.3,0,Champions & VIP Loyalists
+CUST-1563,23,5,1890.04,378.01,3,At-Risk High Spenders
+CUST-1564,29,4,314.35,78.59,1,Promising Recent Shoppers
+CUST-1565,26,14,2589.95,185.0,3,At-Risk High Spenders
+CUST-1566,110,8,1228.84,153.6,1,Promising Recent Shoppers
+CUST-1567,199,5,330.36,66.07,1,Promising Recent Shoppers
+CUST-1568,170,2,398.68999999999994,199.34,2,Hibernating / Churned
+CUST-1570,28,5,1229.2199999999998,245.84,3,At-Risk High Spenders
+CUST-1571,12,6,2200.05,366.68,3,At-Risk High Spenders
+CUST-1572,178,3,296.25,98.75,2,Hibernating / Churned
+CUST-1573,61,15,2712.51,180.83,3,At-Risk High Spenders
+CUST-1574,26,10,1821.05,182.1,3,At-Risk High Spenders
+CUST-1575,24,8,877.36,109.67,3,At-Risk High Spenders
+CUST-1576,195,3,143.89,47.96,2,Hibernating / Churned
+CUST-1577,128,3,162.25,54.08,2,Hibernating / Churned
+CUST-1579,6,48,8458.82,176.23,0,Champions & VIP Loyalists
+CUST-1581,81,6,1986.7600000000002,331.13,3,At-Risk High Spenders
+CUST-1583,5,1,135.45,135.45,1,Promising Recent Shoppers
+CUST-1586,39,4,943.2,235.8,1,Promising Recent Shoppers
+CUST-1589,73,1,332.04,332.04,2,Hibernating / Churned
+CUST-1590,1,21,3652.39,173.92,0,Champions & VIP Loyalists
+CUST-1591,11,10,1544.16,154.42,3,At-Risk High Spenders
+CUST-1592,47,13,2210.09,170.01,3,At-Risk High Spenders
+CUST-1593,77,4,102.6,25.65,2,Hibernating / Churned
+CUST-1594,29,13,2187.92,168.3,3,At-Risk High Spenders
+CUST-1595,137,1,697.68,697.68,1,Promising Recent Shoppers
+CUST-1596,42,1,68.55,68.55,2,Hibernating / Churned
+CUST-1597,317,2,226.12,113.06,2,Hibernating / Churned
+CUST-1598,7,18,2405.57,133.64,0,Champions & VIP Loyalists
+CUST-1599,225,1,64.6,64.6,2,Hibernating / Churned
+CUST-1600,20,7,1109.3799999999999,158.48,3,At-Risk High Spenders
+CUST-1601,77,2,165.12,82.56,2,Hibernating / Churned
+CUST-1602,365,1,125.95,125.95,2,Hibernating / Churned
+CUST-1603,62,7,1141.63,163.09,3,At-Risk High Spenders
+CUST-1604,16,3,511.61,170.54,1,Promising Recent Shoppers
+CUST-1605,118,5,1064.6,212.92,1,Promising Recent Shoppers
+CUST-1606,19,7,1081.21,154.46,3,At-Risk High Spenders
+CUST-1607,29,15,3006.39,200.43,3,At-Risk High Spenders
+CUST-1608,313,2,210.91,105.46,2,Hibernating / Churned
+CUST-1609,209,2,340.61,170.3,2,Hibernating / Churned
+CUST-1610,1,153,25293.66,165.32,0,Champions & VIP Loyalists
+CUST-1612,7,39,7647.16,196.08,0,Champions & VIP Loyalists
+CUST-1613,27,22,3746.15,170.28,3,At-Risk High Spenders
+CUST-1614,7,4,475.34,118.84,3,At-Risk High Spenders
+CUST-1615,52,4,1239.77,309.94,1,Promising Recent Shoppers
+CUST-1616,63,3,737.14,245.71,1,Promising Recent Shoppers
+CUST-1617,104,2,118.82,59.41,2,Hibernating / Churned
+CUST-1618,73,4,452.03,113.01,1,Promising Recent Shoppers
+CUST-1620,8,56,8954.3,159.9,0,Champions & VIP Loyalists
+CUST-1623,184,4,430.07,107.52,1,Promising Recent Shoppers
+CUST-1624,24,13,1850.1999999999998,142.32,3,At-Risk High Spenders
+CUST-1625,2,82,12809.289999999999,156.21,0,Champions & VIP Loyalists
+CUST-1626,128,7,1116.15,159.45,1,Promising Recent Shoppers
+CUST-1627,15,17,3251.4700000000003,191.26,3,At-Risk High Spenders
+CUST-1628,136,5,678.1099999999999,135.62,1,Promising Recent Shoppers
+CUST-1629,157,2,220.68,110.34,2,Hibernating / Churned
+CUST-1630,61,15,1932.25,128.82,3,At-Risk High Spenders
+CUST-1632,128,2,154.07,77.04,2,Hibernating / Churned
+CUST-1633,31,13,2160.0,166.15,3,At-Risk High Spenders
+CUST-1634,36,7,1138.57,162.65,3,At-Risk High Spenders
+CUST-1635,51,15,3568.54,237.9,3,At-Risk High Spenders
+CUST-1636,311,1,52.07,52.07,2,Hibernating / Churned
+CUST-1637,43,6,1285.58,214.26,3,At-Risk High Spenders
+CUST-1638,2,1,118.2,118.2,1,Promising Recent Shoppers
+CUST-1639,233,2,152.76,76.38,2,Hibernating / Churned
+CUST-1640,289,1,102.77,102.77,2,Hibernating / Churned
+CUST-1641,4,37,6837.15,184.79,0,Champions & VIP Loyalists
+CUST-1642,11,9,1207.17,134.13,3,At-Risk High Spenders
+CUST-1643,201,1,18.69,18.69,2,Hibernating / Churned
+CUST-1644,62,2,336.82000000000005,168.41,1,Promising Recent Shoppers
+CUST-1645,5,5,1714.2400000000002,342.85,3,At-Risk High Spenders
+CUST-1646,28,2,429.23,214.62,1,Promising Recent Shoppers
+CUST-1647,345,1,187.58,187.58,2,Hibernating / Churned
+CUST-1648,12,13,2098.51,161.42,3,At-Risk High Spenders
+CUST-1649,43,16,2835.71,177.23,3,At-Risk High Spenders
+CUST-1650,121,2,279.02,139.51,2,Hibernating / Churned
+CUST-1651,44,6,943.3000000000001,157.22,1,Promising Recent Shoppers
+CUST-1652,54,3,162.59,54.2,1,Promising Recent Shoppers
+CUST-1653,161,8,1763.66,220.46,1,Promising Recent Shoppers
+CUST-1654,23,5,741.22,148.24,3,At-Risk High Spenders
+CUST-1655,2,49,5520.13,112.66,0,Champions & VIP Loyalists
+CUST-1656,31,17,2747.36,161.61,3,At-Risk High Spenders
+CUST-1657,63,2,295.13,147.56,1,Promising Recent Shoppers
+CUST-1658,114,1,45.4,45.4,2,Hibernating / Churned
+CUST-1659,39,4,574.44,143.61,1,Promising Recent Shoppers
+CUST-1660,96,3,469.74,156.58,1,Promising Recent Shoppers
+CUST-1661,157,1,111.51,111.51,2,Hibernating / Churned
+CUST-1662,4,8,2065.48,258.18,3,At-Risk High Spenders
+CUST-1663,14,11,1425.77,129.62,3,At-Risk High Spenders
+CUST-1664,70,13,1528.1,117.55,3,At-Risk High Spenders
+CUST-1665,89,4,701.1800000000001,175.3,1,Promising Recent Shoppers
+CUST-1666,81,2,496.96000000000004,248.48,1,Promising Recent Shoppers
+CUST-1667,2,11,1594.2,144.93,0,Champions & VIP Loyalists
+CUST-1668,205,2,93.03,46.52,2,Hibernating / Churned
+CUST-1670,71,1,220.5,220.5,2,Hibernating / Churned
+CUST-1671,27,13,2264.24,174.17,3,At-Risk High Spenders
+CUST-1672,6,32,4461.01,139.41,0,Champions & VIP Loyalists
+CUST-1674,87,5,438.64,87.73,1,Promising Recent Shoppers
+CUST-1675,1,8,1275.39,159.42,3,At-Risk High Spenders
+CUST-1676,48,2,869.01,434.5,1,Promising Recent Shoppers
+CUST-1677,182,4,690.84,172.71,1,Promising Recent Shoppers
+CUST-1678,96,3,182.4,60.8,2,Hibernating / Churned
+CUST-1679,15,8,1664.3200000000002,208.04,3,At-Risk High Spenders
+CUST-1681,10,9,1493.4499999999998,165.94,3,At-Risk High Spenders
+CUST-1682,195,2,403.53999999999996,201.77,2,Hibernating / Churned
+CUST-1683,26,5,802.61,160.52,3,At-Risk High Spenders
+CUST-1684,74,3,166.42000000000002,55.47,2,Hibernating / Churned
+CUST-1685,255,1,71.08,71.08,2,Hibernating / Churned
+CUST-1687,8,16,2089.65,130.6,3,At-Risk High Spenders
+CUST-1688,229,2,135.93,67.96,2,Hibernating / Churned
+CUST-1689,151,6,979.94,163.32,1,Promising Recent Shoppers
+CUST-1690,167,1,33.16,33.16,2,Hibernating / Churned
+CUST-1692,9,6,837.63,139.6,3,At-Risk High Spenders
+CUST-1693,37,4,318.81,79.7,1,Promising Recent Shoppers
+CUST-1697,102,3,164.44,54.81,2,Hibernating / Churned
+CUST-1698,113,3,664.8,221.6,1,Promising Recent Shoppers
+CUST-1699,358,1,76.74,76.74,2,Hibernating / Churned
+CUST-1700,111,8,1399.6899999999998,174.96,1,Promising Recent Shoppers
+CUST-1701,56,17,2497.44,146.91,3,At-Risk High Spenders
+CUST-1702,35,13,1145.82,88.14,3,At-Risk High Spenders
+CUST-1703,241,2,266.3,133.15,2,Hibernating / Churned
+CUST-1705,29,6,909.53,151.59,3,At-Risk High Spenders
+CUST-1706,17,3,461.09000000000003,153.7,1,Promising Recent Shoppers
+CUST-1708,11,8,956.45,119.56,3,At-Risk High Spenders
+CUST-1709,96,1,106.79,106.79,2,Hibernating / Churned
+CUST-1710,66,1,784.1,784.1,1,Promising Recent Shoppers
+CUST-1712,45,4,473.48,118.37,1,Promising Recent Shoppers
+CUST-1713,184,1,17.48,17.48,2,Hibernating / Churned
+CUST-1715,25,8,1376.2,172.02,3,At-Risk High Spenders
+CUST-1716,144,1,39.14,39.14,2,Hibernating / Churned
+CUST-1717,121,1,136.06,136.06,2,Hibernating / Churned
+CUST-1719,74,3,375.63,125.21,1,Promising Recent Shoppers
+CUST-1720,1,19,3131.38,164.81,0,Champions & VIP Loyalists
+CUST-1721,69,2,184.69,92.34,2,Hibernating / Churned
+CUST-1722,278,1,120.17,120.17,2,Hibernating / Churned
+CUST-1723,83,6,385.08,64.18,1,Promising Recent Shoppers
+CUST-1724,255,2,244.16000000000003,122.08,2,Hibernating / Churned
+CUST-1725,33,11,1897.49,172.5,3,At-Risk High Spenders
+CUST-1726,95,7,717.9200000000001,102.56,1,Promising Recent Shoppers
+CUST-1727,45,2,136.25,68.12,2,Hibernating / Churned
+CUST-1728,150,3,464.31,154.77,1,Promising Recent Shoppers
+CUST-1729,1,3,400.67,133.56,3,At-Risk High Spenders
+CUST-1730,97,4,1181.08,295.27,1,Promising Recent Shoppers
+CUST-1731,4,37,5214.45,140.93,0,Champions & VIP Loyalists
+CUST-1732,163,4,1313.52,328.38,1,Promising Recent Shoppers
+CUST-1733,31,6,1129.2,188.2,3,At-Risk High Spenders
+CUST-1734,20,2,142.69,71.34,1,Promising Recent Shoppers
+CUST-1736,46,2,672.01,336.0,1,Promising Recent Shoppers
+CUST-1737,20,3,361.66999999999996,120.56,1,Promising Recent Shoppers
+CUST-1738,71,3,463.81000000000006,154.6,1,Promising Recent Shoppers
+CUST-1739,250,2,274.11,137.06,2,Hibernating / Churned
+CUST-1740,74,2,805.8,402.9,1,Promising Recent Shoppers
+CUST-1741,14,7,1414.1599999999999,202.02,3,At-Risk High Spenders
+CUST-1742,6,6,829.0,138.17,3,At-Risk High Spenders
+CUST-1743,53,2,111.65,55.82,2,Hibernating / Churned
+CUST-1744,3,2,284.75,142.38,1,Promising Recent Shoppers
+CUST-1745,15,9,1129.72,125.52,3,At-Risk High Spenders
+CUST-1746,65,2,619.48,309.74,1,Promising Recent Shoppers
+CUST-1747,5,28,4661.45,166.48,0,Champions & VIP Loyalists
+CUST-1748,4,8,1316.18,164.52,3,At-Risk High Spenders
+CUST-1749,45,4,338.58,84.64,1,Promising Recent Shoppers
+CUST-1750,61,5,813.32,162.66,1,Promising Recent Shoppers
+CUST-1751,35,11,1404.1,127.65,3,At-Risk High Spenders
+CUST-1752,30,11,1882.6200000000001,171.15,3,At-Risk High Spenders
+CUST-1753,16,10,1493.96,149.4,3,At-Risk High Spenders
+CUST-1755,2,108,15620.99,144.64,0,Champions & VIP Loyalists
+CUST-1756,6,11,879.66,79.97,3,At-Risk High Spenders
+CUST-1757,25,3,529.29,176.43,1,Promising Recent Shoppers
+CUST-1758,10,3,504.64,168.21,1,Promising Recent Shoppers
+CUST-1759,70,9,1721.19,191.24,3,At-Risk High Spenders
+CUST-1761,10,40,6709.46,167.74,0,Champions & VIP Loyalists
+CUST-1762,50,4,524.7,131.18,1,Promising Recent Shoppers
+CUST-1764,72,5,608.02,121.6,1,Promising Recent Shoppers
+CUST-1765,79,2,207.68,103.84,2,Hibernating / Churned
+CUST-1766,3,35,6487.7,185.36,0,Champions & VIP Loyalists
+CUST-1767,51,15,2357.11,157.14,3,At-Risk High Spenders
+CUST-1768,40,2,280.74,140.37,1,Promising Recent Shoppers
+CUST-1769,73,2,210.45999999999998,105.23,2,Hibernating / Churned
+CUST-1772,12,15,2487.7799999999997,165.85,3,At-Risk High Spenders
+CUST-1773,240,1,149.14,149.14,2,Hibernating / Churned
+CUST-1774,22,7,688.57,98.37,3,At-Risk High Spenders
+CUST-1775,47,5,1148.46,229.69,1,Promising Recent Shoppers
+CUST-1778,33,5,423.99,84.8,1,Promising Recent Shoppers
+CUST-1779,1,12,2182.12,181.84,0,Champions & VIP Loyalists
+CUST-1781,163,2,36.21,18.1,2,Hibernating / Churned
+CUST-1782,89,9,1782.92,198.1,3,At-Risk High Spenders
+CUST-1783,153,5,1382.6599999999999,276.53,1,Promising Recent Shoppers
+CUST-1784,73,3,378.90000000000003,126.3,1,Promising Recent Shoppers
+CUST-1785,1,20,4232.57,211.63,0,Champions & VIP Loyalists
+CUST-1786,55,8,1055.06,131.88,3,At-Risk High Spenders
+CUST-1787,128,2,502.40999999999997,251.2,1,Promising Recent Shoppers
+CUST-1788,178,2,201.56,100.78,2,Hibernating / Churned
+CUST-1789,198,1,96.04,96.04,2,Hibernating / Churned
+CUST-1790,77,2,562.0,281.0,1,Promising Recent Shoppers
+CUST-1791,97,2,149.63,74.82,2,Hibernating / Churned
+CUST-1792,240,1,116.62,116.62,2,Hibernating / Churned
+CUST-1793,85,1,98.26,98.26,2,Hibernating / Churned
+CUST-1794,57,15,1712.46,114.16,3,At-Risk High Spenders
+CUST-1795,2,34,5702.6,167.72,0,Champions & VIP Loyalists
+CUST-1799,34,9,2239.15,248.79,3,At-Risk High Spenders
