@@ -66,3 +66,4 @@ python bmi_cli.py
    * Add a second calculation with updated weight to showcase the dynamic Matplotlib progression line chart.
    * Briefly demonstrate `bmi_cli.py` in the terminal.
 3. **LinkedIn Tags:** Tag **@Oasis Infobyte** with `#oasisinfobyte #python #tkinter #matplotlib #sqlite #internship`.
+

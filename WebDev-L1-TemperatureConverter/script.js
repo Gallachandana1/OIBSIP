@@ -253,3 +253,4 @@ document.addEventListener('DOMContentLoaded', () => {
   tempInput.value = '25';
   updateUI();
 });
+

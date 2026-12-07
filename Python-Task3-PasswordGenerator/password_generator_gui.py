@@ -252,3 +252,4 @@ class SecurePasswordGeneratorApp(tk.Tk):
 if __name__ == "__main__":
     app = SecurePasswordGeneratorApp()
     app.mainloop()
+

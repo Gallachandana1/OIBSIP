@@ -388,3 +388,4 @@ class BMICalculatorApp(tk.Tk):
 if __name__ == "__main__":
     app = BMICalculatorApp()
     app.mainloop()
+

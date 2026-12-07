@@ -353,3 +353,4 @@ class ModernWeatherApp(tk.Tk):
 if __name__ == "__main__":
     app = ModernWeatherApp()
     app.mainloop()
+

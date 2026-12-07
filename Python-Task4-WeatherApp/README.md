@@ -64,3 +64,4 @@ python weather_cli.py
    * Click the "Switch to °F" button to show live unit conversion across all numbers.
    * Run `weather_cli.py` in terminal to demonstrate command-line capability.
 3. **LinkedIn Tags:** Tag **@Oasis Infobyte** with `#oasisinfobyte #python #weatherapp #tkinter #api #internship`.
+
